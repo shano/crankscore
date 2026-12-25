@@ -1,0 +1,572 @@
+{
+ "exclude": [
+  "https://pacolabs.itch.io/loituma-girl-playdate",
+  "https://ledbetter-games.itch.io/art7",
+  "https://cadinb.itch.io/illumination",
+  "https://tizian.itch.io/playdate-music-box"
+ ],
+ "itch_names": {
+  "https://afk-mario.itch.io/flores": "Flores",
+  "https://alexsussy.itch.io/root-bear": "Root Bear",
+  "https://amazingthew.itch.io/francehorn": "France Horn",
+  "https://benzgrant.itch.io/gatecrasher": "Gatecrasher",
+  "https://bumbleborn.itch.io/echo-the-oracles-scroll": "Echo: The Oracle's Scroll",
+  "https://carsonk.itch.io/crunky": "Crunky",
+  "https://cool-lemon-club.itch.io/the-keyper": "The Keyper",
+  "https://coryb.itch.io/grimoire": "Grimoire",
+  "https://dani-diez.itch.io/under-the-castle": "Under the Castle",
+  "https://ethannicholas.itch.io/crank-tanks": "Crank Tanks",
+  "https://fat-nose-games.itch.io/along-came-a-spider": "Along Came a Spider",
+  "https://flywheel-games.itch.io/pina-rollada": "Piña Rollada",
+  "https://frankbsadgames.itch.io/a-balanced-brew": "A Balanced Brew",
+  "https://gareth.itch.io/etad": "Legend of Etad",
+  "https://gareth.itch.io/pq": "PointlessQuest",
+  "https://ggaughan.itch.io/combi-pool": "Combi Pool",
+  "https://glowtoxgames.itch.io/the-shape-that-waits": "The Shape That Waits",
+  "https://gytiszal.itch.io/mega-dystopia-micro-architect-mdma": "Mega Dystopia Micro Architect",
+  "https://hteumeuleu.itch.io/celeste": "Celeste Classic",
+  "https://hundredrabbits.itch.io/oquonie": "Oquonie",
+  "https://jongjungbu.itch.io/baseball-brat-badventure-playdate": "Baseball Brat Badventure",
+  "https://jongjungbu.itch.io/castle-helios-playdate": "Castle Helios",
+  "https://jongjungbu.itch.io/conquest-of-helios": "Conquest of Helios",
+  "https://jongjungbu.itch.io/the-wizards-apprentice": "The Wizard's Apprentice",
+  "https://king-krab-games.itch.io/reflector": "Reflector",
+  "https://king-krab-games.itch.io/stream": "Stream",
+  "https://kryptoid98.itch.io/mini-monsters": "Mini Monsters",
+  "https://lowtekgames.itch.io/tapeworm-disco-puzzle-playdate": "Tapeworm Disco Puzzle",
+  "https://lu-bu.itch.io/satolite": "satOlite",
+  "https://mouflon-cloud.itch.io/stars-of-the-screen": "Stars of the Screen",
+  "https://ninovanhooff.itch.io/gravity-express": "Gravity Express",
+  "https://nkorth.itch.io/yacht": "LCD Yacht",
+  "https://northide.itch.io/trapdoors": "Trapdoors",
+  "https://orangethiefgames.itch.io/resonant-tale": "Resonant Tale",
+  "https://oscarbraindead.itch.io/onebit-pacman": "OneBit PacMan",
+  "https://osuika.itch.io/super-corporate-tax-evader-playdate": "Super Corporate Tax Evader",
+  "https://paulz.itch.io/loopsy": "Loopsy",
+  "https://pawprints.itch.io/cat-world": "Cat World",
+  "https://pawprints.itch.io/skwish-playdate": "Skwish",
+  "https://pixel-ghost.itch.io/lifestooshort": "Life's Too Short",
+  "https://pixel-ghost.itch.io/timefromearth": "Time From Earth",
+  "https://pixelatedopus.itch.io/castle-tintagel": "Castle Tintagel",
+  "https://pocketgames.itch.io/binairo": "Binairo",
+  "https://possiblyaxolotl.itch.io/rocketbytes": "Rocket Bytes",
+  "https://qhoang.itch.io/solar-descent": "Solar Descent",
+  "https://r-d-k.itch.io/down-the-oubliette": "Down the Oubliette",
+  "https://r-d-k.itch.io/sketch-share-solve": "Sketch, Share, Solve",
+  "https://rngpartygames.itch.io/bloom": "Bloom",
+  "https://ronlent.itch.io/eyeland": "Eyeland",
+  "https://sp-ecialgames.itch.io/slitherlink-pd": "Slitherlink PD",
+  "https://squidgod.itch.io/almost-tennis": "Almost Tennis",
+  "https://squidgod.itch.io/core-fault": "Core Fault",
+  "https://squidgod.itch.io/escape-from-complex-32": "Escape From Complex 32",
+  "https://squidgod.itch.io/pocket-pets": "Pocket Pets!",
+  "https://thatsmaik.itch.io/woodland": "Woodland",
+  "https://thestoff.itch.io/overseer": "Overseer",
+  "https://thestrangest.itch.io/shadow-gadget": "Shadow Gadget",
+  "https://thestrangest.itch.io/shining-gadget": "Shining Gadget",
+  "https://timboe.itch.io/factory-farming": "Factory Farming",
+  "https://timboe.itch.io/you-cannot-go-back": "You Cannot Go Back!",
+  "https://tkers.itch.io/soko": "Soko",
+  "https://tkers.itch.io/voidblazers": "Voidblazers",
+  "https://toadleyundercontrol.itch.io/reelisticfishing": "Reel-istic Fishing",
+  "https://twentyminutemile.itch.io/smolitaire": "Smolitaire",
+  "https://vogelscript.itch.io/fish-n-feathers": "Fish'n Feathers",
+  "https://vogelscript.itch.io/sparrow-solitaire": "Sparrow Solitaire",
+  "https://wuffderhundeheld.itch.io/maze": "Maze",
+  "https://zenzoa.itch.io/rainblocks": "Rainblocks"
+ },
+ "games": {
+  "A Balanced Brew": {
+   "genre": "Simulation",
+   "note": "Unicycle platforming that commenters repeatedly name as the best use of the crank, with plenty of levels."
+  },
+  "A Fool's Errand": {},
+  "A Joke That's Worth $0.99": {
+   "note": "A very hard crank game that tells a very long joke. Fans enjoy the punishment; others gave up."
+  },
+  "Almost Tennis": {
+   "genre": "Sports"
+  },
+  "Along Came a Spider": {
+   "genre": "Adventure"
+  },
+  "Angel Pop": {
+   "genre": "Action"
+  },
+  "Baseball Brat Badventure": {
+   "genre": "Platformer"
+  },
+  "Binairo": {
+   "genre": "Puzzle"
+  },
+  "Black Hole Havoc": {
+   "genre": "Puzzle",
+   "season": 2,
+   "note": "A bubble-shooter with strong presentation and humour, plus an arcade mode after the story."
+  },
+  "Blippo+": {
+   "season": 2,
+   "note": "A streaming TV experiment more than a game. Some call it the peak of the device; others don't connect with it."
+  },
+  "Bloom": {
+   "genre": "Simulation",
+   "note": "A flower-shop story played in short daily visits. Liked for its narrative and soundtrack."
+  },
+  "Bonkhope": {
+   "genre": "Adventure",
+   "season": 3
+  },
+  "Boogie Loops": {
+   "season": 1
+  },
+  "Bwirds": {
+   "genre": "Puzzle"
+  },
+  "Carve Jr.": {
+   "genre": "Action"
+  },
+  "Castle Helios": {
+   "genre": "Adventure"
+  },
+  "Castle Tintagel": {
+   "genre": "Platformer"
+  },
+  "Casual Birder": {
+   "genre": "Adventure",
+   "season": 1,
+   "note": "A small bird-photography adventure from the first week of Season One, often compared to early monster-collecting games."
+  },
+  "Cat World": {
+   "genre": "Adventure"
+  },
+  "CatchaDiablos": {
+   "genre": "Action",
+   "season": 2,
+   "note": "Distinctive look and mechanics. One reviewer liked it but found the controls and hit boxes frustrating."
+  },
+  "Celeste Classic": {
+   "genre": "Platformer"
+  },
+  "Chance's Lucky Escape": {
+   "genre": "Adventure",
+   "season": 2,
+   "note": "A short, episodic point-and-click with plenty of charm and little challenge."
+  },
+  "Clash Cards": {},
+  "Combi Pool": {
+   "genre": "Puzzle"
+  },
+  "Conquest of Helios": {
+   "genre": "Strategy"
+  },
+  "Core Fault": {
+   "genre": "Action"
+  },
+  "Crank Tanks": {
+   "genre": "Shooter"
+  },
+  "Crankin's Time Travel Adventure": {
+   "genre": "Action",
+   "season": 1,
+   "note": "A tricky time-control puzzle game, and a few people's favourite on the system."
+  },
+  "CrankShaft": {},
+  "Crunky": {
+   "genre": "Action"
+  },
+  "Deep Space Dapper Squad": {},
+  "Demon Quest '85": {
+   "season": 1
+  },
+  "Devils on the Moon Pinball": {
+   "genre": "Action",
+   "note": "The clear favourite when people ask what's new. Even commenters who don't like pinball recommend it."
+  },
+  "Dig! Dig! Dino!": {
+   "genre": "Simulation",
+   "season": 2,
+   "note": "Loved as a relaxing, moreish digger with strong art. The mixed votes all say the same thing: there is little strategy in it."
+  },
+  "Diora": {
+   "genre": "Puzzle"
+  },
+  "Direct Drive": {
+   "genre": "Adventure"
+  },
+  "Down the Oubliette": {
+   "genre": "Strategy"
+  },
+  "Echo: The Oracle's Scroll": {
+   "genre": "Adventure",
+   "note": "A combat-free Metroidvania built on platforming challenge. One commenter ranks it second only to Hollow Knight."
+  },
+  "Escape From Complex 32": {
+   "genre": "Action"
+  },
+  "Executive Golf DX": {
+   "genre": "Sports",
+   "season": 1
+  },
+  "Eyeland": {
+   "genre": "Adventure"
+  },
+  "Factory Farming": {
+   "genre": "Simulation"
+  },
+  "Fish'n Feathers": {
+   "genre": "Action"
+  },
+  "Flores": {
+   "genre": "Puzzle"
+  },
+  "France Horn": {
+   "genre": "Simulation"
+  },
+  "Fulcrum Defender": {
+   "genre": "Action",
+   "season": 2,
+   "note": "A crank shooter from the maker of FTL. Fans cite varied weapon upgrades and long-term replay. Launch balance problems were patched."
+  },
+  "Gatecrasher": {
+   "genre": "Action"
+  },
+  "Generations": {
+   "genre": "Puzzle"
+  },
+  "Gloom Gate": {
+   "genre": "Adventure",
+   "season": 3,
+   "note": "Season Three's standout for visuals and parry combat. Complaints centre on its short length and abrupt ending."
+  },
+  "Grand Tour Legends": {
+   "genre": "Racing",
+   "note": "Crank-powered cycling. It clicks once you work out the boost system, which isn't well explained."
+  },
+  "Gravity Express": {
+   "genre": "Platformer",
+   "note": "A cargo-flying game in the Lunar Lander tradition. Praised for its physics and amount of content."
+  },
+  "Grimoire": {
+   "genre": "Puzzle"
+  },
+  "Gun Trails": {
+   "genre": "Action"
+  },
+  "Hablet": {},
+  "Hand of the Divine": {},
+  "Hellevator": {
+   "season": 3
+  },
+  "houm": {
+   "season": 3
+  },
+  "Hyper Meteor": {
+   "genre": "Action",
+   "season": 1
+  },
+  "Icy Dungeon": {},
+  "IFO": {},
+  "Inspector Waffles: Early Days": {
+   "genre": "Adventure"
+  },
+  "Inventory Hero": {
+   "season": 1
+  },
+  "Labyrinth": {},
+  "LCD Yacht": {
+   "genre": "Card Game"
+  },
+  "Legend of Etad": {
+   "genre": "Adventure"
+  },
+  "Life's Too Short": {
+   "genre": "Adventure"
+  },
+  "Long Puppy": {
+   "genre": "Platformer",
+   "season": 2
+  },
+  "Loopsy": {
+   "genre": "Puzzle"
+  },
+  "Mars After Midnight": {
+   "genre": "Simulation",
+   "note": "Widely called a must-own for its charm and presentation. The dissent is consistent: RPGFan and a few commenters found it thin, repetitive or too easy."
+  },
+  "Maze": {
+   "genre": "Puzzle"
+  },
+  "Medial": {
+   "genre": "Puzzle"
+  },
+  "Mega Dystopia Micro Architect": {
+   "genre": "Puzzle"
+  },
+  "Mini Monsters": {
+   "genre": "Simulation"
+  },
+  "No Caddie Included": {
+   "genre": "Sports"
+  },
+  "Omaze": {
+   "genre": "Puzzle",
+   "season": 1
+  },
+  "OneBit PacMan": {
+   "genre": "Action"
+  },
+  "Oom": {
+   "genre": "Action"
+  },
+  "Oquonie": {
+   "genre": "Puzzle"
+  },
+  "Otto's Galactic Groove!!": {
+   "genre": "Rhythm",
+   "season": 2,
+   "note": "A rhythm game that won over people who don't usually play them. An early buggy release was patched."
+  },
+  "Outside Parties": {
+   "genre": "Adventure"
+  },
+  "Overseer": {
+   "genre": "Adventure"
+  },
+  "P-Racing": {
+   "genre": "Racing",
+   "note": "Technically impressive racing with a missions mode. One player found the driving basic."
+  },
+  "Paper Pilot": {
+   "genre": "Action"
+  },
+  "Pick Pack Pup": {
+   "genre": "Puzzle",
+   "season": 1,
+   "note": "A cheerful matching puzzler from Season One with replay value and a likeable story."
+  },
+  "Piña Rollada": {
+   "genre": "Platformer"
+  },
+  "Pocket Pets!": {
+   "genre": "Simulation"
+  },
+  "PointlessQuest": {
+   "genre": "Role Playing"
+  },
+  "Post Hero": {
+   "genre": "Action"
+  },
+  "Propeller Rat": {
+   "genre": "Action"
+  },
+  "Pullfrog Deluxe": {
+   "genre": "Puzzle",
+   "note": "Falling blocks crossed with a platformer. Commenters call it clever, and Time Extension gave it 9 out of 10."
+  },
+  "Rainblocks": {
+   "genre": "Puzzle"
+  },
+  "Ratcheteer": {
+   "genre": "Adventure",
+   "season": 1,
+   "note": "The Season One pick for anyone who likes Game Boy Zelda."
+  },
+  "Recommendation Dog!!": {
+   "genre": "Simulation"
+  },
+  "Reel-istic Fishing": {
+   "genre": "Simulation",
+   "note": "A regular in top-five lists, and the third most named game in one thread's own tally."
+  },
+  "Reflections: Nightingale": {
+   "genre": "Adventure"
+  },
+  "Reflector": {
+   "genre": "Action"
+  },
+  "Rendsword": {
+   "genre": "Puzzle"
+  },
+  "Resonant Tale": {
+   "genre": "Adventure",
+   "note": "A few-hours-long Zelda-style adventure that keeps appearing on favourites lists."
+  },
+  "Ribbit Rogue": {},
+  "Rocket Bytes": {
+   "genre": "Platformer"
+  },
+  "Root Bear": {
+   "genre": "Simulation",
+   "note": "The game people hand to friends to show off the device. A simple high-score pour-the-drink loop."
+  },
+  "Rowbot Rally": {
+   "genre": "Racing"
+  },
+  "Sasquatchers": {
+   "season": 1
+  },
+  "satOlite": {
+   "genre": "Strategy"
+  },
+  "Saturday Edition": {
+   "genre": "Adventure",
+   "season": 1,
+   "note": "A story-led point-and-click that many call the high point of Season One. Light on gameplay, and one commenter ranked it their least favourite of the season."
+  },
+  "Shadow Gadget": {
+   "genre": "Simulation"
+  },
+  "Shadowgate PD": {
+   "genre": "Adventure",
+   "season": 2
+  },
+  "Shift": {
+   "genre": "Puzzle"
+  },
+  "Shining Gadget": {
+   "genre": "Simulation"
+  },
+  "Sketch, Share, Solve": {
+   "genre": "Puzzle"
+  },
+  "Skew": {
+   "genre": "Action"
+  },
+  "Skwish": {
+   "genre": "Puzzle"
+  },
+  "Skyward Battles": {},
+  "Slitherlink PD": {
+   "genre": "Puzzle"
+  },
+  "Smolitaire": {
+   "genre": "Card Game"
+  },
+  "Soggy Froggy": {
+   "genre": "Action",
+   "season": 3,
+   "note": "A charming one-screen score chaser. Split opinion: some keep coming back, others think it too slight for a paid season."
+  },
+  "Soko": {
+   "genre": "Puzzle"
+  },
+  "Solar Descent": {
+   "genre": "Adventure"
+  },
+  "Spacerat Miner": {
+   "genre": "Action"
+  },
+  "Sparrow Solitaire": {
+   "genre": "Puzzle",
+   "note": "Mahjong solitaire with a very large number of layouts. Commenters call it polished and hard to put down."
+  },
+  "Spellcorked!": {
+   "genre": "Simulation",
+   "season": 1
+  },
+  "Spilled Mushrooms": {
+   "genre": "Puzzle",
+   "note": "The most recommended game in the threads. People return daily for its solvable card puzzles. One commenter found there was too much information to weigh at once."
+  },
+  "Spooky Squad": {},
+  "Star Sled": {
+   "genre": "Action",
+   "season": 1
+  },
+  "Stars of the Screen": {
+   "genre": "Puzzle"
+  },
+  "Stream": {
+   "genre": "Puzzle"
+  },
+  "Suborbital Salvage": {},
+  "Summit": {
+   "genre": "Platformer"
+  },
+  "Super Corporate Tax Evader": {
+   "genre": "Action"
+  },
+  "Tapeworm Disco Puzzle": {
+   "genre": "Puzzle"
+  },
+  "Taria & Como": {
+   "genre": "Adventure",
+   "season": 2,
+   "note": "Praised for its comic-style cutscenes, story and polish. Several people hadn't reached it when they posted."
+  },
+  "Tau": {
+   "genre": "Action"
+  },
+  "The Keyper": {
+   "genre": "Adventure"
+  },
+  "The Shape That Waits": {
+   "genre": "Action"
+  },
+  "The Whiteout": {
+   "genre": "Adventure",
+   "season": 2,
+   "note": "A post-apocalyptic adventure praised for its story. Mixed votes mention backtracking and fussy positioning."
+  },
+  "The Wizard's Apprentice": {
+   "genre": "Simulation"
+  },
+  "Time From Earth": {
+   "genre": "Adventure"
+  },
+  "Tiny Turnip": {
+   "genre": "Platformer",
+   "season": 2,
+   "note": "Often named the best of Season Two. Praised for climbing controls that feel built for the crank, and for having several hours of exploration."
+  },
+  "Trackminia": {
+   "genre": "Racing"
+  },
+  "Trapdoors": {
+   "genre": "Puzzle"
+  },
+  "Treasure Chasers": {},
+  "Under the Castle": {
+   "genre": "Adventure",
+   "note": "A compact take on classic Rogue. Frequently called essential, though a little short."
+  },
+  "Up in Smoke": {
+   "season": 1
+  },
+  "Voidblazers": {
+   "genre": "Shooter"
+  },
+  "Wheelsprung": {
+   "genre": "Platformer",
+   "season": 2,
+   "note": "A physics bike game with a lot of levels. Challenging without feeling unfair, though one reviewer found it sluggish."
+  },
+  "Whitewater Wipeout": {
+   "genre": "Action",
+   "season": 1
+  },
+  "Wirewalk": {
+   "genre": "Adventure"
+  },
+  "Woodland": {
+   "genre": "Adventure"
+  },
+  "Word Trip": {
+   "genre": "Puzzle"
+  },
+  "You Cannot Go Back!": {
+   "genre": "Adventure"
+  },
+  "Yoyozo": {
+   "genre": "Action"
+  },
+  "Zero Zero: Perfect Stop": {
+   "genre": "Simulation",
+   "note": "A train-driving sim admired for its visuals and sound. Short, and best for people who like the idea of driving trains."
+  },
+  "Zipper": {
+   "genre": "Strategy",
+   "season": 1
+  }
+ }
+}

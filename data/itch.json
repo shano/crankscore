@@ -1,0 +1,355 @@
+{
+ "updated": "2026-12-25",
+ "games": {
+  "https://afk-mario.itch.io/flores": {
+   "title": "Flores",
+   "stars": 4.9,
+   "votes": 10
+  },
+  "https://alexsussy.itch.io/root-bear": {
+   "title": "Root Bear",
+   "stars": 4.9,
+   "votes": 56
+  },
+  "https://amazingthew.itch.io/francehorn": {
+   "title": "France Horn",
+   "stars": 4.8,
+   "votes": 25
+  },
+  "https://benzgrant.itch.io/gatecrasher": {
+   "title": "Gatecrasher",
+   "stars": 5.0,
+   "votes": 20
+  },
+  "https://bumbleborn.itch.io/echo-the-oracles-scroll": {
+   "title": "Echo: The Oracle's Scroll",
+   "stars": 4.9,
+   "votes": 17
+  },
+  "https://carsonk.itch.io/crunky": {
+   "title": "Crunky",
+   "stars": 4.7,
+   "votes": 15
+  },
+  "https://cool-lemon-club.itch.io/the-keyper": {
+   "title": "The Keyper",
+   "stars": 5.0,
+   "votes": 14
+  },
+  "https://coryb.itch.io/grimoire": {
+   "title": "Grimoire",
+   "stars": 4.7,
+   "votes": 23
+  },
+  "https://dani-diez.itch.io/under-the-castle": {
+   "title": "Under the Castle",
+   "stars": 5.0,
+   "votes": 32
+  },
+  "https://ethannicholas.itch.io/crank-tanks": {
+   "title": "Crank Tanks",
+   "stars": 4.9,
+   "votes": 8
+  },
+  "https://fat-nose-games.itch.io/along-came-a-spider": {
+   "title": "Along Came a Spider",
+   "stars": 4.5,
+   "votes": 15
+  },
+  "https://flywheel-games.itch.io/pina-rollada": {
+   "title": "Piña Rollada",
+   "stars": 5.0,
+   "votes": 11
+  },
+  "https://frankbsadgames.itch.io/a-balanced-brew": {
+   "title": "A Balanced Brew",
+   "stars": 4.8,
+   "votes": 38
+  },
+  "https://gareth.itch.io/etad": {
+   "title": "Legend of Etad",
+   "stars": 5.0,
+   "votes": 23
+  },
+  "https://gareth.itch.io/pq": {
+   "title": "PointlessQuest",
+   "stars": 4.3,
+   "votes": 20
+  },
+  "https://ggaughan.itch.io/combi-pool": {
+   "title": "Combi Pool",
+   "stars": 4.8,
+   "votes": 9
+  },
+  "https://glowtoxgames.itch.io/the-shape-that-waits": {
+   "title": "The Shape That Waits",
+   "stars": 5.0,
+   "votes": 29
+  },
+  "https://gytiszal.itch.io/mega-dystopia-micro-architect-mdma": {
+   "title": "Mega Dystopia Micro Architect",
+   "stars": 4.8,
+   "votes": 11
+  },
+  "https://hteumeuleu.itch.io/celeste": {
+   "title": "Celeste Classic",
+   "stars": 4.8,
+   "votes": 29
+  },
+  "https://hundredrabbits.itch.io/oquonie": {
+   "title": "Oquonie",
+   "stars": 4.5,
+   "votes": 43
+  },
+  "https://jongjungbu.itch.io/baseball-brat-badventure-playdate": {
+   "title": "Baseball Brat Badventure",
+   "stars": 5.0,
+   "votes": 8
+  },
+  "https://jongjungbu.itch.io/castle-helios-playdate": {
+   "title": "Castle Helios",
+   "stars": 4.5,
+   "votes": 10
+  },
+  "https://jongjungbu.itch.io/conquest-of-helios": {
+   "title": "Conquest of Helios",
+   "stars": 4.7,
+   "votes": 15
+  },
+  "https://jongjungbu.itch.io/the-wizards-apprentice": {
+   "title": "The Wizard's Apprentice",
+   "stars": 4.7,
+   "votes": 20
+  },
+  "https://king-krab-games.itch.io/reflector": {
+   "title": "Reflector",
+   "stars": 4.9,
+   "votes": 9
+  },
+  "https://king-krab-games.itch.io/stream": {
+   "title": "Stream",
+   "stars": 4.8,
+   "votes": 16
+  },
+  "https://kryptoid98.itch.io/mini-monsters": {
+   "title": "Mini Monsters",
+   "stars": 5.0,
+   "votes": 10
+  },
+  "https://ledbetter-games.itch.io/art7": {
+   "title": "ART7 + ART-O-Ween",
+   "stars": 4.7,
+   "votes": 12
+  },
+  "https://lowtekgames.itch.io/tapeworm-disco-puzzle-playdate": {
+   "title": "Tapeworm Disco Puzzle",
+   "stars": 4.8,
+   "votes": 24
+  },
+  "https://lu-bu.itch.io/satolite": {
+   "title": "satOlite",
+   "stars": 4.7,
+   "votes": 10
+  },
+  "https://mouflon-cloud.itch.io/stars-of-the-screen": {
+   "title": "Stars of the Screen",
+   "stars": 4.7,
+   "votes": 19
+  },
+  "https://ninovanhooff.itch.io/gravity-express": {
+   "title": "Gravity Express",
+   "stars": 5.0,
+   "votes": 21
+  },
+  "https://nkorth.itch.io/yacht": {
+   "title": "LCD Yacht",
+   "stars": 4.6,
+   "votes": 17
+  },
+  "https://northide.itch.io/trapdoors": {
+   "title": "Trapdoors",
+   "stars": 4.6,
+   "votes": 13
+  },
+  "https://orangethiefgames.itch.io/resonant-tale": {
+   "title": "Resonant Tale",
+   "stars": 4.9,
+   "votes": 16
+  },
+  "https://oscarbraindead.itch.io/onebit-pacman": {
+   "title": "OneBit PacMan",
+   "stars": 4.5,
+   "votes": 10
+  },
+  "https://osuika.itch.io/super-corporate-tax-evader-playdate": {
+   "title": "super corporate tax evader",
+   "stars": 4.7,
+   "votes": 35
+  },
+  "https://pacolabs.itch.io/loituma-girl-playdate": {
+   "title": "Loituma Girl",
+   "stars": 4.6,
+   "votes": 22
+  },
+  "https://paulz.itch.io/loopsy": {
+   "title": "Loopsy",
+   "stars": 4.6,
+   "votes": 18
+  },
+  "https://pawprints.itch.io/cat-world": {
+   "title": "CAT WORLD",
+   "stars": 4.6,
+   "votes": 11
+  },
+  "https://pawprints.itch.io/skwish-playdate": {
+   "title": "Skwish",
+   "stars": 4.8,
+   "votes": 40
+  },
+  "https://pixel-ghost.itch.io/lifestooshort": {
+   "title": "Life's Too Short",
+   "stars": 4.9,
+   "votes": 32
+  },
+  "https://pixel-ghost.itch.io/timefromearth": {
+   "title": "Time From Earth",
+   "stars": 4.5,
+   "votes": 11
+  },
+  "https://pixelatedopus.itch.io/castle-tintagel": {
+   "title": "Castle Tintagel",
+   "stars": 4.5,
+   "votes": 12
+  },
+  "https://pocketgames.itch.io/binairo": {
+   "title": "Binairo",
+   "stars": 4.9,
+   "votes": 14
+  },
+  "https://possiblyaxolotl.itch.io/rocketbytes": {
+   "title": "Rocket Bytes",
+   "stars": 4.8,
+   "votes": 32
+  },
+  "https://qhoang.itch.io/solar-descent": {
+   "title": "SOLAR DESCENT",
+   "stars": 5.0,
+   "votes": 11
+  },
+  "https://r-d-k.itch.io/down-the-oubliette": {
+   "title": "Down the Oubliette",
+   "stars": 4.6,
+   "votes": 10
+  },
+  "https://r-d-k.itch.io/sketch-share-solve": {
+   "title": "Sketch, Share, Solve",
+   "stars": 4.9,
+   "votes": 53
+  },
+  "https://rngpartygames.itch.io/bloom": {
+   "title": "Bloom",
+   "stars": 4.8,
+   "votes": 77
+  },
+  "https://ronlent.itch.io/eyeland": {
+   "title": "EYELAND",
+   "stars": 4.9,
+   "votes": 78
+  },
+  "https://sp-ecialgames.itch.io/slitherlink-pd": {
+   "title": "Slitherlink PD",
+   "stars": 4.9,
+   "votes": 17
+  },
+  "https://squidgod.itch.io/almost-tennis": {
+   "title": "Almost Tennis",
+   "stars": 4.9,
+   "votes": 8
+  },
+  "https://squidgod.itch.io/core-fault": {
+   "title": "Core Fault",
+   "stars": 4.8,
+   "votes": 13
+  },
+  "https://squidgod.itch.io/escape-from-complex-32": {
+   "title": "Escape From Complex 32",
+   "stars": 4.8,
+   "votes": 9
+  },
+  "https://squidgod.itch.io/pocket-pets": {
+   "title": "Pocket Pets!",
+   "stars": 4.9,
+   "votes": 14
+  },
+  "https://thatsmaik.itch.io/woodland": {
+   "title": "Woodland",
+   "stars": 4.9,
+   "votes": 15
+  },
+  "https://thestoff.itch.io/overseer": {
+   "title": "Overseer",
+   "stars": 4.8,
+   "votes": 20
+  },
+  "https://thestrangest.itch.io/shadow-gadget": {
+   "title": "Shadow Gadget",
+   "stars": 4.5,
+   "votes": 14
+  },
+  "https://thestrangest.itch.io/shining-gadget": {
+   "title": "Shining Gadget",
+   "stars": 4.9,
+   "votes": 8
+  },
+  "https://timboe.itch.io/factory-farming": {
+   "title": "Factory Farming",
+   "stars": 4.8,
+   "votes": 14
+  },
+  "https://timboe.itch.io/you-cannot-go-back": {
+   "title": "You Cannot Go Back!",
+   "stars": 4.5,
+   "votes": 13
+  },
+  "https://tkers.itch.io/soko": {
+   "title": "Soko",
+   "stars": 4.6,
+   "votes": 10
+  },
+  "https://tkers.itch.io/voidblazers": {
+   "title": "Voidblazers",
+   "stars": 4.7,
+   "votes": 10
+  },
+  "https://toadleyundercontrol.itch.io/reelisticfishing": {
+   "title": "Reel-istic Fishing",
+   "stars": 4.8,
+   "votes": 23
+  },
+  "https://twentyminutemile.itch.io/smolitaire": {
+   "title": "Smolitaire",
+   "stars": 4.9,
+   "votes": 35
+  },
+  "https://vogelscript.itch.io/fish-n-feathers": {
+   "title": "Fish'n Feathers",
+   "stars": 4.9,
+   "votes": 18
+  },
+  "https://vogelscript.itch.io/sparrow-solitaire": {
+   "title": "Sparrow Solitaire",
+   "stars": 4.9,
+   "votes": 28
+  },
+  "https://wuffderhundeheld.itch.io/maze": {
+   "title": "MAZE",
+   "stars": 4.9,
+   "votes": 16
+  },
+  "https://zenzoa.itch.io/rainblocks": {
+   "title": "Rainblocks",
+   "stars": 4.5,
+   "votes": 26
+  }
+ }
+}

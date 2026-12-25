@@ -1,0 +1,85 @@
+{
+ "updated": "2026-12-25",
+ "games": {
+  "Mars After Midnight": [
+   {
+    "outlet": "Time Extension",
+    "shown": "9/10",
+    "score": 90,
+    "url": "https://www.timeextension.com/reviews/playdate/mars-after-midnight"
+   },
+   {
+    "outlet": "Siliconera",
+    "shown": "9/10",
+    "score": 90,
+    "url": "https://critpicks.com/games/mars-after-midnight"
+   },
+   {
+    "outlet": "MonsterVine",
+    "shown": "4.5/5",
+    "score": 90,
+    "url": "https://critpicks.com/games/mars-after-midnight"
+   },
+   {
+    "outlet": "Multiplayer.it",
+    "shown": "8.5/10",
+    "score": 85,
+    "url": "https://critpicks.com/games/mars-after-midnight"
+   },
+   {
+    "outlet": "The Refined Geek",
+    "shown": "8.25/10",
+    "score": 82.5,
+    "url": "https://therefinedgeek.com.au/index.php/2024/07/22/mars-after-midnight-self-help-and-mux-oil/"
+   },
+   {
+    "outlet": "Gabriel Toschi",
+    "shown": "8/10",
+    "score": 80,
+    "url": "https://www.gabtoschi.com/blog/review/mars-after-midnight"
+   },
+   {
+    "outlet": "Video Games Are Good",
+    "shown": "8/10",
+    "score": 80,
+    "url": "https://www.videogamesgood.com/post/review-mars-after-midnight-lucas-pope-at-his-friendliest"
+   },
+   {
+    "outlet": "RPGFan",
+    "shown": "60/100",
+    "score": 60,
+    "url": "https://www.rpgfan.com/review/mars-after-midnight/"
+   }
+  ],
+  "Under the Castle": [
+   {
+    "outlet": "Time Extension",
+    "shown": "9/10",
+    "score": 90,
+    "url": "https://www.timeextension.com/reviews/playdate/under-the-castle"
+   },
+   {
+    "outlet": "RPGFan",
+    "shown": "83/100",
+    "score": 83,
+    "url": "https://www.rpgfan.com/review/under-the-castle/"
+   }
+  ],
+  "Pullfrog Deluxe": [
+   {
+    "outlet": "Time Extension",
+    "shown": "9/10",
+    "score": 90,
+    "url": "https://www.timeextension.com/reviews/playdate/pullfrog-playdate-deluxe"
+   }
+  ],
+  "Paper Pilot": [
+   {
+    "outlet": "Time Extension",
+    "shown": "9/10",
+    "score": 90,
+    "url": "https://www.timeextension.com/reviews/playdate/paper-pilot"
+   }
+  ]
+ }
+}

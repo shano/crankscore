@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crankscore</title>
+<meta name="description" content="An unofficial review aggregator for games on the Playdate handheld, like Metacritic. Ranks games by blending critic reviews, player ratings from itch.io, and sentiment from Reddit threads. Search, filter by genre or season, sort, change source weights, and open a game for its evidence and links. Yellow and black with 1-bit dither patterns.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--y:light-dark(#ffc91f,#ffc91f);--k:#191713;--bg:light-dark(#fff,#191713);--ink:light-dark(#191713,#f6f1e4);--mut:light-dark(#5f594c,#b9b19d);--line:light-dark(#d9d4c7,#3d392f);--soft:light-dark(#f5f2ea,#26231c);--bad:light-dark(#c2321b,#ff8a70)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1120px;margin:auto;padding:0 16px}
+h1,h2,.px{font-family:"Pixelify Sans",Figtree,sans-serif;font-weight:700;line-height:1.05;margin:0}
+a{color:inherit;text-underline-offset:3px}
+button,input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:2px solid var(--ink);border-radius:8px;min-height:44px;padding:0 12px}
+button{cursor:pointer;font-weight:600}:focus-visible{outline:3px solid #2b6cff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{background:var(--y);color:var(--k);padding:22px 0 0}
+.top h1{font-size:clamp(34px,6vw,52px)}
+.top p{margin:8px 0 0;max-width:60ch}
+.pod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px;align-items:end}
+.pod button{background:none;border:0;border-radius:0;padding:0;color:var(--k);text-align:center;display:block}
+.pod canvas{width:100%;max-width:250px;aspect-ratio:1;display:block;margin:auto;image-rendering:pixelated}
+.pod .px{display:block;font-size:clamp(34px,8vw,64px)}
+.pod b{display:block;font-size:clamp(14px,2.4vw,20px);line-height:1.2;min-height:2.4em;font-weight:800}
+.pod button:nth-child(2) canvas{max-width:210px}.pod button:nth-child(3) canvas{max-width:180px}
+</style>
+<header class="top"><div class="w"><h1>Crankscore</h1>
+<p>Critics, player ratings and Reddit opinion for Playdate games, in one number. Unofficial. Player ratings from itch.io updated __ITCH_DATE__.</p>
+<div class="pod" id="pod"></div></div></header>
+<style>
+.ctl{padding:22px 0 6px;display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:10px}
+.ctl label,.wt label{display:block;font-size:14px;font-weight:600}.ctl input,.ctl select{width:100%;margin-top:4px}
+.wt{border-bottom:2px solid var(--ink)}.wt summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.wt div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:16px;align-items:end;padding:4px 0 16px}
+.wt input{width:100%;padding:0;border:0;accent-color:var(--y);background:none}
+.st{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;padding:10px 0;color:var(--mut)}
+.st label{display:flex;align-items:center;gap:8px;min-height:44px;color:var(--ink)}.st input{min-height:0;width:22px;height:22px;accent-color:var(--ink)}
+@media(max-width:700px){.ctl{grid-template-columns:repeat(2,minmax(0,1fr))}.ctl label:nth-child(1){grid-column:1/-1}.wt div{grid-template-columns:1fr}}
+</style>
+<main class="w">
+<div class="ctl"><label>Find a game<input id="q" type="search" placeholder="Try mushrooms" autocomplete="off"></label>
+<label>Sort by<select id="sort"><option value="o">Overall</option><option value="P">Player ratings</option><option value="R">Reddit</option><option value="C">Critics</option><option value="v">Most discussed</option><option value="d">Biggest split</option></select></label>
+<label>Genre<select id="genre"><option value="">All genres</option></select></label>
+<label>Released in<select id="season"><option value="">Anywhere</option><option value="1">Season One</option><option value="2">Season Two</option><option value="3">Season Three</option><option value="0">Catalog or itch.io</option></select></label></div>
+<details class="wt" id="wt"><summary>Change how sources are weighted</summary><div>
+<label>Critics <span id="lc"></span><input id="wc" type="range" min="0" max="100" step="5" value="30"></label>
+<label>Player ratings <span id="lp"></span><input id="wp" type="range" min="0" max="100" step="5" value="40"></label>
+<label>Reddit <span id="lr"></span><input id="wr" type="range" min="0" max="100" step="5" value="30"></label><button id="reset">Reset</button></div></details>
+<div class="st"><span id="count" role="status"></span><label><input type="checkbox" id="thin">Include games with little evidence</label></div>
+<style>
+.g{border-bottom:1px solid var(--line)}
+.g summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:34px minmax(0,1fr) 64px 110px 110px 110px;gap:14px;align-items:center;padding:12px 0}
+.g summary::-webkit-details-marker{display:none}.g summary:hover{background:var(--soft)}
+.g .rk{color:var(--mut);font-size:20px}.g .nm b{font-size:18px;line-height:1.2;display:block}.g .nm span{color:var(--mut);font-size:14px}
+.sc{background:var(--y);color:var(--k);font-size:32px;text-align:center;border-radius:8px;padding:8px 0}.sc.t{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.m{font-size:14px}.m i{display:block;height:10px;border:1px solid var(--ink);margin-top:3px;position:relative;font-style:normal}
+.m i u{position:absolute;inset:0 auto 0 0;background:repeating-conic-gradient(var(--ink) 0 25%,transparent 0 50%) 0 0/4px 4px}
+.m.no{color:var(--mut)}.m.no i{border-style:dashed;border-color:var(--mut)}
+.d{padding:2px 0 22px 48px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px}.d p{margin:0;grid-column:1/-1;max-width:68ch}
+.d h3{font-size:16px;margin:8px 0 4px}.d ul{margin:0;padding:0;list-style:none}.d li{padding:5px 0;overflow-wrap:anywhere}
+.sb{display:flex;height:22px;border:2px solid var(--ink);margin:4px 0}.sb span{height:100%}.sb .a{background:var(--ink)}.sb .b{background:repeating-conic-gradient(var(--ink) 0 25%,transparent 0 50%) 0 0/4px 4px}.sb .c{background:var(--bad)}
+#more{margin:20px 0 40px}
+@media(max-width:700px){.g summary{grid-template-columns:26px repeat(3,minmax(0,1fr)) 58px;gap:8px 10px}.g .nm{grid-column:2/5}.sc{grid-column:5;font-size:28px}.m{grid-row:2}.m:nth-of-type(2){grid-column:2}.m:nth-of-type(3){grid-column:3}.m:nth-of-type(4){grid-column:4}.d{padding-left:0;grid-template-columns:1fr}}
+</style>
+<section id="list" aria-label="Ranked games"></section><button id="more">Show all</button>
+</main>
+<style>
+.how{background:var(--y);color:var(--k);padding:36px 0 44px}.how h2{font-size:34px;margin-bottom:14px}.how .c{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px 32px}.how h3{margin:0 0 4px;font-size:18px}.how p{margin:0}.how .c+p{margin-top:22px;max-width:70ch}
+</style>
+<footer class="how"><div class="w"><h2>How the number is made</h2><div class="c">
+<div><h3>Critics</h3><p>The plain average of published review scores, converted to 100. Only __CRITIC_GAMES__ games have a score here, because few outlets put numbers on Playdate games. Updated __CRITICS_DATE__.</p></div>
+<div><h3>Player ratings</h3><p>Star ratings from <a href="https://itch.io/games/top-rated/tag-playdate">itch.io</a>, refreshed weekly. Raw stars bunch together near 4.8, so they are spread around 75. Games with few votes are pulled toward the average.</p></div>
+<div><h3>Reddit</h3><p>__OPINIONS__ opinions from __THREAD_COUNT__ r/PlaydateConsole threads, last updated __REDDIT_DATE__. Each person counts once per game in a thread, marked positive, mixed or negative. Developers plugging their own games are left out. A game needs two voices for a score.</p></div>
+<div><h3>Read it with care</h3><p>Most threads ask for recommendations, so Reddit leans positive and disappointed players are under-counted. Season games aren't rated on itch.io, so many of them rank on Reddit alone. A missing rating doesn't mean a bad game.</p></div>
+</div><p>A missing source is skipped and its weight shared among the others. The main ranking needs two sources, or one with at least five Reddit voices. The first set of Reddit opinions was coded by Claude using keyword matching plus manual corrections, so expect a few errors. Not affiliated with Panic.</p></div></footer>
+<script id="data" type="application/json">__DATA__</script>
+<script>{
+const G=JSON.parse(document.getElementById('data').textContent),T=__THREADS__,W=__WEIGHTS__;
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const D={q:'',sort:'o',genre:'',season:'',wc:W[0],wp:W[1],wr:W[2],thin:false};let all=false;const open=new Set();
+const score=(g,w)=>{let a=0,b=0;[[g.C,w[0]],[g.P,w[1]],[g.R,w[2]]].forEach(([v,q])=>{if(v!=null){a+=v*q;b+=q}});return b?a/b:null};
+const voices=g=>g.r?g.r[0]+g.r[1]+g.r[2]:0;
+const split=g=>{const v=[g.C,g.P,g.R].filter(x=>x!=null);return v.length>1?Math.max(...v)-Math.min(...v):-1};
+$('genre').insertAdjacentHTML('beforeend',[...new Set(G.map(g=>g.ge))].sort().map(x=>`<option>${E(x)}</option>`).join(''));
+const read=()=>({q:$('q').value,sort:$('sort').value,genre:$('genre').value,season:$('season').value,wc:+$('wc').value,wp:+$('wp').value,wr:+$('wr').value,thin:$('thin').checked});
+const put=s=>{for(const k in D)k=='thin'?$(k).checked=!!s[k]:$(k).value=s[k]??D[k]};
+const S=['Catalog or itch.io','Season One','Season Two','Season Three'];
+const bar=(l,v,x)=>`<div class="m ${v==null?'no':''}">${l} ${v==null?'none':Math.round(v)}<i><u style="width:${v||0}%"></u></i></div>`;
+function detail(g){const r=g.r,n=voices(g);let h='<div class="d">';if(g.note)h+=`<p>${E(g.note)}</p>`;
+ h+='<div><h3>Ratings</h3><ul>'+(g.c||[]).map(c=>`<li><a href="${E(c[3])}">${E(c[0])}</a>: ${E(c[1])}</li>`).join('')
+ +(g.i?`<li><a href="${E(g.iu)}">itch.io</a>: ${g.i[0].toFixed(1)} / 5 from ${g.i[1]} ratings</li>`:'')+(g.c||g.i?'':'<li>No numeric rating found.</li>')+'</ul></div>';
+ h+='<div><h3>Reddit</h3>'+(n?`<div class="sb">${['a','b','c'].map((c,i)=>r[i]?`<span class="${c}" style="width:${r[i]/n*100}%"></span>`:'').join('')}</div>${r[0]} positive, ${r[1]} mixed, ${r[2]} negative<ul>${g.t.map(t=>`<li><a href="https://www.reddit.com/r/PlaydateConsole/comments/${t}/">${E(T[t])}</a></li>`).join('')}</ul>`:'No opinions in the threads read.')+'</div></div>';return h}
+function draw(){const s=read(),w=[s.wc,s.wp,s.wr],q=s.q.trim().toLowerCase();
+ $('lc').textContent=s.wc;$('lp').textContent=s.wp;$('lr').textContent=s.wr;
+ let L=G.map(g=>({g,o:score(g,w)})).filter(x=>x.o!=null&&(s.thin||q||x.g.ok)&&(!q||x.g.n.toLowerCase().includes(q))&&(!s.genre||x.g.ge==s.genre)&&(!s.season||(x.g.s||0)==+s.season));
+ const key={o:x=>x.o,P:x=>x.g.P??-1,R:x=>x.g.R??-1,C:x=>x.g.C??-1,v:x=>voices(x.g),d:x=>split(x.g)}[s.sort];
+ L.sort((a,b)=>key(b)-key(a)||b.o-a.o);const show=all?L:L.slice(0,25);
+ $('count').textContent=L.length?`${L.length} game${L.length==1?'':'s'}${q&&!s.thin?', including those with little evidence':''}`:(w.some(Boolean)?'No games match. Try fewer filters.':'Give at least one source some weight.');
+ $('list').innerHTML=show.map(({g,o},i)=>`<details class="g" data-n="${E(g.n)}" ${open.has(g.n)?'open':''}><summary><span class="rk px">${i+1}</span><div class="nm"><b>${E(g.n)}</b><span>${E(g.ge)}, ${S[g.s||0]}</span></div><span class="sc px ${g.ok?'':'t'}">${Math.round(o)}</span>${bar('Critics',g.C)}${bar('Players',g.P)}${bar('Reddit',g.R)}</summary>${open.has(g.n)?detail(g):''}</details>`).join('');
+ $('more').hidden=all||L.length<=25;$('more').textContent=`Show all ${L.length}`;
+ try{localStorage.setItem('crankscore',JSON.stringify(s))}catch{}}
+$('list').addEventListener('toggle',e=>{const d=e.target,n=d.dataset.n;if(!n)return;if(d.open){open.add(n);if(!d.querySelector('.d'))d.insertAdjacentHTML('beforeend',detail(G.find(g=>g.n==n)))}else open.delete(n)},true);
+const B=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
+function ball(c,v){const n=c.width=c.height=72,x=c.getContext('2d'),R=33;x.fillStyle='#191713';for(let j=0;j<n;j++)for(let i=0;i<n;i++){const a=(i-35.5)/R,b=(j-35.5)/R,d=a*a+b*b;if(d>1)continue;const z=Math.sqrt(1-d),l=(-.5*a-.62*b+.6*z);if(d>.93||l<(B[(j%4)*4+i%4]+.5)/16*.95)x.fillRect(i,j,1,1)}}
+const top3=G.filter(g=>g.ok).map(g=>({g,o:score(g,W)})).sort((a,b)=>b.o-a.o).slice(0,3);
+$('pod').innerHTML=top3.map(({g,o})=>`<button data-n="${E(g.n)}"><canvas aria-hidden="true"></canvas><span class="px">${Math.round(o)}</span><b>${E(g.n)}</b></button>`).join('');
+document.querySelectorAll('#pod canvas').forEach((c,i)=>ball(c,top3[i].o));
+const jump=n=>{put(D);open.add(n);draw();[...document.querySelectorAll('.g')].find(d=>d.dataset.n==n)?.scrollIntoView({block:'center'})};
+$('pod').onclick=e=>{const b=e.target.closest('button');if(b)jump(b.dataset.n)};
+let saved;try{saved=JSON.parse(localStorage.getItem('crankscore'))}catch{}put({...D,...(saved||{})});draw();
+for(const k in D)$(k).addEventListener(k=='q'||k[0]=='w'?'input':'change',()=>{all=false;draw()});
+$('reset').onclick=()=>{put({...read(),wc:W[0],wp:W[1],wr:W[2]});draw()};$('more').onclick=()=>{all=true;draw()};
+}</script></body></html>
