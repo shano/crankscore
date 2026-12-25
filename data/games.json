@@ -567,6 +567,52 @@
   "Zipper": {
    "genre": "Strategy",
    "season": 1
-  }
+  },
+  "Lost Your Marbles": {
+   "genre": "Adventure",
+   "season": 1
+  },
+  "Flipper Lifter": {
+   "genre": "Action",
+   "season": 1
+  },
+  "Echoic Memory": {
+   "genre": "Puzzle",
+   "season": 1
+  },
+  "Snak": {
+   "genre": "Action",
+   "season": 1
+  },
+  "Questy Chess": {
+   "genre": "Puzzle",
+   "season": 1
+  },
+  "Battleship Godios": {
+   "genre": "Shooter",
+   "season": 1
+  },
+  "b360": {
+   "genre": "Action",
+   "season": 1
+  },
+  "Sound Mind": {
+   "genre": "Other",
+   "season": 3
+  },
+  "Cross Words": {
+   "genre": "Puzzle",
+   "season": 3
+  },
+  "Chance's Lucky Escape 2": {
+   "genre": "Adventure",
+   "season": 3
+  },
+  "Terratopia: March of the Demon King": {},
+  "Poker Poker Magic": {},
+  "Crankstone": {},
+  "Carte Blanche": {},
+  "Cranky Cove": {},
+  "Office Chair Curling": {}
  }
 }

@@ -62,7 +62,7 @@ class Scores(unittest.TestCase):
 
     def test_every_name_in_data_is_a_known_game(self):
         known = set(build.load("games")["games"])
-        used = set(build.load("critics")["games"])
+        used = set(build.load("critics")["games"]) | set(build.load("reviews")["games"])
         for t in build.load("reddit")["threads"].values():
             used |= set(t["games"])
         self.assertEqual(used - known, set())

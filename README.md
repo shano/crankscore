@@ -1,6 +1,6 @@
 # Crankscore
 
-An unofficial score aggregator for Playdate games. It blends critic reviews, player ratings and Reddit opinion into one number. Static page, Python standard library only, hosted free on GitHub Pages.
+An unofficial score aggregator for Playdate games. It blends reviews, player ratings and Reddit opinion into one number. Static page, Python standard library only, hosted free on GitHub Pages.
 
 ## Deploy
 
@@ -15,7 +15,8 @@ gh workflow run pages.yml
 | Source | File | Updated |
 |---|---|---|
 | itch.io | `data/itch.json` | Every Monday, automatically |
-| Critics | `data/critics.json` | By hand |
+| Reviews with a published score | `data/critics.json` | By hand |
+| Reviews without one | `data/reviews.json` | By hand |
 | Reddit | `data/reddit.json` | By hand, with `scripts/add_thread.py` |
 | Genre, season, notes | `data/games.json` | By hand |
 
@@ -23,9 +24,14 @@ Backloggd isn't used, because its robots.txt disallows automated access to its l
 
 Pushing a data change redeploys the site. When you edit a file by hand, change its `updated` date too, because the page shows it.
 
+### Reviews without a score
+
+`data/reviews.json` holds verdicts judged by reading the review: loved it (92), liked it (78), mixed (55), disliked it (35). These carry `"read": true` and show an asterisk on the page. Forum reviews with star ratings are here too, without that flag. Claude judged the first set. Always link the review, and only use sites whose robots.txt allows it.
+
 ### Sources we don't use
 
 - **PDGames** (pdgamez.com) has star ratings for Season games, which would fill the biggest gap, but its robots.txt refuses automated access. Ask the owner before using it.
+- **GameFAQs** blocks Claude and other AI bots by name.
 - **Metacritic and OpenCritic** scores for ports such as Ratcheteer DX. They rate the port, not the Playdate version.
 - **itch.io comments.** Mostly fans thanking the developer, so they would inflate games sold there.
 
@@ -44,11 +50,11 @@ itch.io games appear by themselves with the genre "Other". Add an entry to `game
 
 ## Scoring
 
-- **Critics (30%)**: plain average, out of 100.
-- **Players (40%)**: itch.io stars, centred on 75 because raw stars bunch together. Games with few votes are pulled toward 4.7.
+- **Reviews (40%)**: average out of 100, with every game starting from two imaginary average reviews so a lone review can't swing it.
+- **Players (30%)**: itch.io stars. Games with few votes are pulled toward 4.7.
 - **Reddit (30%)**: share of positive voices, with mixed counting half. Every game starts from three imaginary voices at 60%, so two fans don't outrank twenty.
 
-A missing source shares its weight among the rest. The main ranking needs two sources, or one with at least five Reddit voices. The constants are at the top of `scripts/build.py`.
+Each source is then spread around 75, so an 80 means the same everywhere. A missing source shares its weight among the rest. The main ranking needs two sources, five Reddit voices or three reviews. The constants are at the top of `scripts/build.py`.
 
 ## When the refresh fails
 

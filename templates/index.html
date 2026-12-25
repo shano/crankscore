@@ -27,7 +27,7 @@ button{cursor:pointer;font-weight:600}:focus-visible{outline:3px solid #2b6cff;o
 .pod button:nth-child(2) canvas{max-width:210px}.pod button:nth-child(3) canvas{max-width:180px}
 </style>
 <header class="top"><div class="w"><h1>Crankscore</h1>
-<p>Critics, player ratings and Reddit opinion for Playdate games, in one number. Unofficial. Player ratings from itch.io updated __ITCH_DATE__.</p>
+<p>Reviews, player ratings and Reddit opinion for Playdate games, in one number. Unofficial. Player ratings from itch.io updated __ITCH_DATE__.</p>
 <div class="pod" id="pod"></div></div></header>
 <style>
 .ctl{padding:22px 0 6px;display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:10px}
@@ -41,11 +41,11 @@ button{cursor:pointer;font-weight:600}:focus-visible{outline:3px solid #2b6cff;o
 </style>
 <main class="w">
 <div class="ctl"><label>Find a game<input id="q" type="search" placeholder="Try mushrooms" autocomplete="off"></label>
-<label>Sort by<select id="sort"><option value="o">Overall</option><option value="P">Player ratings</option><option value="R">Reddit</option><option value="C">Critics</option><option value="v">Most discussed</option><option value="d">Biggest split</option></select></label>
+<label>Sort by<select id="sort"><option value="o">Overall</option><option value="P">Player ratings</option><option value="R">Reddit</option><option value="C">Reviews</option><option value="v">Most discussed</option><option value="d">Biggest split</option></select></label>
 <label>Genre<select id="genre"><option value="">All genres</option></select></label>
 <label>Released in<select id="season"><option value="">Anywhere</option><option value="1">Season One</option><option value="2">Season Two</option><option value="3">Season Three</option><option value="0">Catalog or itch.io</option></select></label></div>
 <details class="wt" id="wt"><summary>Change how sources are weighted</summary><div>
-<label>Critics <span id="lc"></span><input id="wc" type="range" min="0" max="100" step="5" value="30"></label>
+<label>Reviews <span id="lc"></span><input id="wc" type="range" min="0" max="100" step="5" value="30"></label>
 <label>Player ratings <span id="lp"></span><input id="wp" type="range" min="0" max="100" step="5" value="40"></label>
 <label>Reddit <span id="lr"></span><input id="wr" type="range" min="0" max="100" step="5" value="30"></label><button id="reset">Reset</button></div></details>
 <div class="st"><span id="count" role="status"></span><label><input type="checkbox" id="thin">Include games with little evidence</label></div>
@@ -70,11 +70,11 @@ button{cursor:pointer;font-weight:600}:focus-visible{outline:3px solid #2b6cff;o
 .how{background:light-dark(#3a1a8a,#150733);color:#f5efff;padding:36px 0 44px}.how h2,.how h3{color:var(--y)}.how h2{font-size:34px;margin-bottom:14px}.how .c{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px 32px}.how h3{margin:0 0 4px;font-size:18px}.how p{margin:0}.how .c+p{margin-top:22px;max-width:70ch}
 </style>
 <footer class="how"><div class="w"><h2>How the number is made</h2><div class="c">
-<div><h3>Critics</h3><p>The plain average of published review scores, converted to 100. Only __CRITIC_GAMES__ games have a score here, because few outlets put numbers on Playdate games. Updated __CRITICS_DATE__.</p></div>
+<div><h3>Reviews</h3><p>__REVIEW_COUNT__ verdicts on __CRITIC_GAMES__ games from outlets and blogs, collected __CRITICS_DATE__. Where a review has no score, Claude judged it as loved (92), liked (78), mixed (55) or disliked (35). Games with few reviews are pulled toward the average.</p></div>
 <div><h3>Player ratings</h3><p>Star ratings from <a href="https://itch.io/games/top-rated/tag-playdate">itch.io</a>, refreshed weekly. Raw stars bunch together near 4.8, so they are spread around 75. Games with few votes are pulled toward the average.</p></div>
 <div><h3>Reddit</h3><p>__OPINIONS__ opinions from __THREAD_COUNT__ r/PlaydateConsole threads, last updated __REDDIT_DATE__. Each person counts once per game in a thread, marked positive, mixed or negative. Developers plugging their own games are left out. A game needs two voices for a score.</p></div>
-<div><h3>Read it with care</h3><p>Most threads ask for recommendations, so Reddit leans positive and disappointed players are under-counted. Season games aren't rated on itch.io, so many of them rank on Reddit alone. A missing rating doesn't mean a bad game.</p></div>
-</div><p>A missing source is skipped and its weight shared among the others. The main ranking needs two sources, or one with at least five Reddit voices. The first set of Reddit opinions was coded by Claude using keyword matching plus manual corrections, so expect a few errors. Not affiliated with Panic.</p></div></footer>
+<div><h3>Read it with care</h3><p>Most threads ask for recommendations, so Reddit leans positive and disappointed players are under-counted. Some blogs mostly write about games they like, so reviews lean positive too. Most Season One reviews are first impressions. A missing rating doesn't mean a bad game.</p></div>
+</div><p>All three sources are spread around 75, so 90 means near the top of this list, not 90% approval. A missing source is skipped and its weight shared among the others. The main ranking needs two sources, five Reddit voices or three reviews. The first set of Reddit opinions was coded by Claude using keyword matching plus manual corrections, so expect a few errors. Not affiliated with Panic.</p></div></footer>
 <script id="data" type="application/json">__DATA__</script>
 <script>{
 const G=JSON.parse(document.getElementById('data').textContent),T=__THREADS__,W=__WEIGHTS__;
@@ -89,8 +89,8 @@ const put=s=>{for(const k in D)k=='thin'?$(k).checked=!!s[k]:$(k).value=s[k]??D[
 const S=['Catalog or itch.io','Season One','Season Two','Season Three'];
 const bar=(l,v,x)=>`<div class="m ${v==null?'no':''}">${l} ${v==null?'none':Math.round(v)}<i><u style="width:${v||0}%"></u></i></div>`;
 function detail(g){const r=g.r,n=voices(g);let h='<div class="d">';if(g.note)h+=`<p>${E(g.note)}</p>`;
- h+='<div><h3>Ratings</h3><ul>'+(g.c||[]).map(c=>`<li><a href="${E(c[3])}">${E(c[0])}</a>: ${E(c[1])}</li>`).join('')
- +(g.i?`<li><a href="${E(g.iu)}">itch.io</a>: ${g.i[0].toFixed(1)} / 5 from ${g.i[1]} ratings</li>`:'')+(g.c||g.i?'':'<li>No numeric rating found.</li>')+'</ul></div>';
+ h+='<div><h3>Ratings</h3><ul>'+(g.c||[]).map(c=>`<li><a href="${E(c[3])}">${E(c[0])}</a>: ${E(c[1])}${c[4]?' *':''}</li>`).join('')
+ +(g.i?`<li><a href="${E(g.iu)}">itch.io</a>: ${g.i[0].toFixed(1)} / 5 from ${g.i[1]} ratings</li>`:'')+(g.c||g.i?'':'<li>No reviews or ratings found.</li>')+'</ul>'+((g.c||[]).some(c=>c[4])?'<p style="font-size:14px;color:var(--mut)">* No score published. Claude read the review and judged its verdict.</p>':'')+'</div>';
  h+='<div><h3>Reddit</h3>'+(n?`<div class="sb">${['a','b','c'].map((c,i)=>r[i]?`<span class="${c}" style="width:${r[i]/n*100}%"></span>`:'').join('')}</div>${r[0]} positive, ${r[1]} mixed, ${r[2]} negative<ul>${g.t.map(t=>`<li><a href="https://www.reddit.com/r/PlaydateConsole/comments/${t}/">${E(T[t])}</a></li>`).join('')}</ul>`:'No opinions in the threads read.')+'</div></div>';return h}
 function draw(){const s=read(),w=[s.wc,s.wp,s.wr],q=s.q.trim().toLowerCase();
  $('lc').textContent=s.wc;$('lp').textContent=s.wp;$('lr').textContent=s.wr;
@@ -98,7 +98,7 @@ function draw(){const s=read(),w=[s.wc,s.wp,s.wr],q=s.q.trim().toLowerCase();
  const key={o:x=>x.o,P:x=>x.g.P??-1,R:x=>x.g.R??-1,C:x=>x.g.C??-1,v:x=>voices(x.g),d:x=>split(x.g)}[s.sort];
  L.sort((a,b)=>key(b)-key(a)||b.o-a.o);const show=all?L:L.slice(0,25);
  $('count').textContent=L.length?`${L.length} game${L.length==1?'':'s'}${q&&!s.thin?', including those with little evidence':''}`:(w.some(Boolean)?'No games match. Try fewer filters.':'Give at least one source some weight.');
- $('list').innerHTML=show.map(({g,o},i)=>`<details class="g" data-n="${E(g.n)}" ${open.has(g.n)?'open':''}><summary><span class="rk px">${i+1}</span><div class="nm"><b>${E(g.n)}</b><span>${E(g.ge)}, ${S[g.s||0]}</span></div><span class="sc px ${g.ok?'':'t'}">${Math.round(o)}</span>${bar('Critics',g.C)}${bar('Players',g.P)}${bar('Reddit',g.R)}</summary>${open.has(g.n)?detail(g):''}</details>`).join('');
+ $('list').innerHTML=show.map(({g,o},i)=>`<details class="g" data-n="${E(g.n)}" ${open.has(g.n)?'open':''}><summary><span class="rk px">${i+1}</span><div class="nm"><b>${E(g.n)}</b><span>${E(g.ge)}, ${S[g.s||0]}</span></div><span class="sc px ${g.ok?'':'t'}">${Math.round(o)}</span>${bar('Reviews',g.C)}${bar('Players',g.P)}${bar('Reddit',g.R)}</summary>${open.has(g.n)?detail(g):''}</details>`).join('');
  $('more').hidden=all||L.length<=25;$('more').textContent=`Show all ${L.length}`;
  try{localStorage.setItem('crankscore',JSON.stringify(s))}catch{}}
 $('list').addEventListener('toggle',e=>{const d=e.target,n=d.dataset.n;if(!n)return;if(d.open){open.add(n);if(!d.querySelector('.d'))d.insertAdjacentHTML('beforeend',detail(G.find(g=>g.n==n)))}else open.delete(n)},true);
