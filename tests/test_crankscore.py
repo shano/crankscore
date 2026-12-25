@@ -60,9 +60,14 @@ class Scores(unittest.TestCase):
     def test_missing_source_shares_its_weight(self):
         self.assertEqual(build.overall({"C": None, "P": 80, "R": 80}), 80)
 
+    def test_ratings_pool_itch_and_catalog_votes(self):
+        g = {"i": [4.0, 10], "pd": [5.0, 30]}
+        stars, votes = build.pooled(g)
+        self.assertEqual((round(stars, 4), votes), (4.75, 40))
+
     def test_every_name_in_data_is_a_known_game(self):
         known = set(build.load("games")["games"])
-        used = set(build.load("critics")["games"]) | set(build.load("reviews")["games"])
+        used = set(build.load("critics")["games"]) | set(build.load("reviews")["games"]) | set(build.load("pdgames")["games"])
         for t in build.load("reddit")["threads"].values():
             used |= set(t["games"])
         self.assertEqual(used - known, set())

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Crankscore</title>
-<meta name="description" content="An unofficial review aggregator for games on the Playdate handheld, like Metacritic. Ranks games by blending critic reviews, player ratings from itch.io, and sentiment from Reddit threads. Search, filter by genre or season, sort, change source weights, and open a game for its evidence and links. Yellow and purple with 1-bit dither patterns.">
+<meta name="description" content="An unofficial review aggregator for games on the Playdate handheld, like Metacritic. Ranks games by blending critic reviews, player ratings from itch.io and the Playdate catalog, and sentiment from Reddit threads. Search, filter by genre or season, sort, change source weights, and open a game for its evidence and links. Yellow and purple with 1-bit dither patterns.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Figtree:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light dark;--y:#ffc91f;--k:#2b1166;--p:light-dark(#5b2bcb,#ffc91f);--on:light-dark(#ffd84d,#2b1166);--bg:light-dark(#fbf9ff,#1f0d4a);--ink:light-dark(#2b1166,#f5efff);--mut:light-dark(#65548f,#c3b3ea);--line:light-dark(#ddd0f7,#432a80);--soft:light-dark(#f0e8ff,#2e1766);--bad:light-dark(#c2321b,#ff8f78)}
@@ -71,7 +71,7 @@ button{cursor:pointer;font-weight:600}:focus-visible{outline:3px solid #2b6cff;o
 </style>
 <footer class="how"><div class="w"><h2>How the number is made</h2><div class="c">
 <div><h3>Reviews</h3><p>__REVIEW_COUNT__ verdicts on __CRITIC_GAMES__ games from outlets and blogs, collected __CRITICS_DATE__. Where a review has no score, Claude judged it as loved (92), liked (78), mixed (55) or disliked (35). Games with few reviews are pulled toward the average.</p></div>
-<div><h3>Player ratings</h3><p>Star ratings from <a href="https://itch.io/games/top-rated/tag-playdate">itch.io</a>, refreshed weekly. Raw stars bunch together near 4.8, so they are spread around 75. Games with few votes are pulled toward the average.</p></div>
+<div><h3>Player ratings</h3><p>Star ratings from <a href="https://itch.io/games/top-rated/tag-playdate">itch.io</a>, refreshed weekly, pooled with Playdate catalog ratings collected from <a href="https://pdgamez.com">PDGames</a> with its owner's permission. Raw stars bunch together near 4.8, so they are spread around 75. Games with few votes are pulled toward the average.</p></div>
 <div><h3>Reddit</h3><p>__OPINIONS__ opinions from __THREAD_COUNT__ r/PlaydateConsole threads, last updated __REDDIT_DATE__. Each person counts once per game in a thread, marked positive, mixed or negative. Developers plugging their own games are left out. A game needs two voices for a score.</p></div>
 <div><h3>Read it with care</h3><p>Most threads ask for recommendations, so Reddit leans positive and disappointed players are under-counted. Some blogs mostly write about games they like, so reviews lean positive too. Most Season One reviews are first impressions. A missing rating doesn't mean a bad game.</p></div>
 </div><p>All three sources are spread around 75, so 90 means near the top of this list, not 90% approval. A missing source is skipped and its weight shared among the others. The main ranking needs two sources, five Reddit voices or three reviews. The first set of Reddit opinions was coded by Claude using keyword matching plus manual corrections, so expect a few errors. Not affiliated with Panic.</p></div></footer>
@@ -90,8 +90,10 @@ const S=['Catalog or itch.io','Season One','Season Two','Season Three'];
 const bar=(l,v,x)=>`<div class="m ${v==null?'no':''}">${l} ${v==null?'none':Math.round(v)}<i><u style="width:${v||0}%"></u></i></div>`;
 function detail(g){const r=g.r,n=voices(g);let h='<div class="d">';if(g.note)h+=`<p>${E(g.note)}</p>`;
  h+='<div><h3>Ratings</h3><ul>'+(g.c||[]).map(c=>`<li><a href="${E(c[3])}">${E(c[0])}</a>: ${E(c[1])}${c[4]?' *':''}</li>`).join('')
- +(g.i?`<li><a href="${E(g.iu)}">itch.io</a>: ${g.i[0].toFixed(1)} / 5 from ${g.i[1]} ratings</li>`:'')+(g.c||g.i?'':'<li>No reviews or ratings found.</li>')+'</ul>'+((g.c||[]).some(c=>c[4])?'<p style="font-size:14px;color:var(--mut)">* No score published. Claude read the review and judged its verdict.</p>':'')+'</div>';
- h+='<div><h3>Reddit</h3>'+(n?`<div class="sb">${['a','b','c'].map((c,i)=>r[i]?`<span class="${c}" style="width:${r[i]/n*100}%"></span>`:'').join('')}</div>${r[0]} positive, ${r[1]} mixed, ${r[2]} negative<ul>${g.t.map(t=>`<li><a href="https://www.reddit.com/r/PlaydateConsole/comments/${t}/">${E(T[t])}</a></li>`).join('')}</ul>`:'No opinions in the threads read.')+'</div></div>';return h}
+ +(g.i?`<li><a href="${E(g.iu)}">itch.io</a>: ${g.i[0].toFixed(1)} / 5 from ${g.i[1]} ratings</li>`:'')
+ +(g.pd?`<li><a href="${E(g.pdu)}">Playdate Catalog</a>: ${g.pd[0].toFixed(1)} / 5 from ${g.pd[1]} ratings</li>`:'')
+ +(g.c||g.i||g.pd?'':'<li>No reviews or ratings found.</li>')+'</ul>'+((g.c||[]).some(c=>c[4])?'<p style="font-size:14px;color:var(--mut)">* No score published. Claude read the review and judged its verdict.</p>':'')+'</div>';
+ h+='<div><h3>Reddit</h3>'+(n?`<div class="sb">${['a','b','c'].map((c,i)=>r[i]?`<span class="${c}" style="width:${r[i]/n*100}%"></span>`:'').join('')}</div>${r[0]} positive, ${r[1]} mixed, ${r[2]} negative<ul>${g.t.map(t=>`<li><a href="https://www.reddit.com/r/PlaydateConsole/comments/${t}/">${E(T[t])}</li>`).join('')}</ul>`:'No opinions in the threads read.')+'</div></div>';return h}
 function draw(){const s=read(),w=[s.wc,s.wp,s.wr],q=s.q.trim().toLowerCase();
  $('lc').textContent=s.wc;$('lp').textContent=s.wp;$('lr').textContent=s.wr;
  let L=G.map(g=>({g,o:score(g,w)})).filter(x=>x.o!=null&&(s.thin||q||x.g.ok)&&(!q||x.g.n.toLowerCase().includes(q))&&(!s.genre||x.g.ge==s.genre)&&(!s.season||(x.g.s||0)==+s.season));
@@ -112,4 +114,4 @@ $('pod').onclick=e=>{const b=e.target.closest('button');if(b)jump(b.dataset.n)};
 let saved;try{saved=JSON.parse(localStorage.getItem('crankscore'))}catch{}put({...D,...(saved||{})});draw();
 for(const k in D)$(k).addEventListener(k=='q'||k[0]=='w'?'input':'change',()=>{all=false;draw()});
 $('reset').onclick=()=>{put({...read(),wc:W[0],wp:W[1],wr:W[2]});draw()};$('more').onclick=()=>{all=true;draw()};
-}</script></body></html>
+</script></body></html>

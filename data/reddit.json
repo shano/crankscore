@@ -4,1866 +4,718 @@
   "14zfej6": {
    "title": "Anybody have some favorite catalog games? A few caught my eye on the list but I’m looking for first hand reviews.",
    "games": {
-    "A Balanced Brew": [
-     4,
-     0,
-     0
-    ],
-    "Carve Jr.": [
-     1,
-     0,
-     0
-    ],
-    "Clash Cards": [
-     1,
-     0,
-     0
-    ],
-    "Generations": [
-     1,
-     0,
-     0
-    ],
-    "Grand Tour Legends": [
-     2,
-     0,
-     0
-    ],
-    "Gravity Express": [
-     3,
-     0,
-     0
-    ],
-    "Gun Trails": [
-     1,
-     0,
-     0
-    ],
-    "Legend of Etad": [
-     1,
-     0,
-     0
-    ],
-    "P-Racing": [
-     2,
-     1,
-     0
-    ],
-    "Recommendation Dog!!": [
-     1,
-     0,
-     0
-    ],
-    "Shift": [
-     1,
-     0,
-     0
-    ],
-    "Skew": [
-     2,
-     0,
-     0
-    ],
-    "Sparrow Solitaire": [
-     1,
-     0,
-     0
-    ],
-    "Treasure Chasers": [
-     1,
-     0,
-     0
-    ],
-    "Word Trip": [
-     3,
-     0,
-     0
-    ]
+    "A Balanced Brew": [4, 0, 0],
+    "Carve Jr.": [1, 0, 0],
+    "Clash Cards": [1, 0, 0],
+    "Generations": [1, 0, 0],
+    "Grand Tour Legends": [2, 0, 0],
+    "Gravity Express": [3, 0, 0],
+    "Gun Trails": [1, 0, 0],
+    "Legend of Etad": [1, 0, 0],
+    "P-Racing": [2, 1, 0],
+    "Recommendation Dog!!": [1, 0, 0],
+    "Shift": [1, 0, 0],
+    "Skew": [2, 0, 0],
+    "Sparrow Solitaire": [1, 0, 0],
+    "Treasure Chasers": [1, 0, 0],
+    "Word Trip": [3, 0, 0]
    }
   },
   "1brvww0": {
    "title": "Just got my Playdate! What are some good games for it?",
    "games": {
-    "A Balanced Brew": [
-     1,
-     0,
-     0
-    ],
-    "A Joke That's Worth $0.99": [
-     1,
-     0,
-     0
-    ],
-    "Casual Birder": [
-     1,
-     0,
-     0
-    ],
-    "Crunky": [
-     1,
-     0,
-     0
-    ],
-    "Eyeland": [
-     2,
-     0,
-     0
-    ],
-    "Grand Tour Legends": [
-     1,
-     0,
-     0
-    ],
-    "Gun Trails": [
-     1,
-     0,
-     0
-    ],
-    "Legend of Etad": [
-     1,
-     0,
-     0
-    ],
-    "Loopsy": [
-     1,
-     0,
-     0
-    ],
-    "Mars After Midnight": [
-     6,
-     0,
-     0
-    ],
-    "Mega Dystopia Micro Architect": [
-     2,
-     0,
-     0
-    ],
-    "Oom": [
-     1,
-     0,
-     0
-    ],
-    "P-Racing": [
-     1,
-     0,
-     0
-    ],
-    "Post Hero": [
-     1,
-     0,
-     0
-    ],
-    "Pullfrog Deluxe": [
-     1,
-     0,
-     0
-    ],
-    "Ratcheteer": [
-     3,
-     0,
-     0
-    ],
-    "Recommendation Dog!!": [
-     1,
-     0,
-     0
-    ],
-    "Reel-istic Fishing": [
-     2,
-     0,
-     0
-    ],
-    "Rendsword": [
-     1,
-     0,
-     0
-    ],
-    "Resonant Tale": [
-     2,
-     0,
-     0
-    ],
-    "Rocket Bytes": [
-     1,
-     0,
-     0
-    ],
-    "Root Bear": [
-     2,
-     0,
-     0
-    ],
-    "Saturday Edition": [
-     1,
-     0,
-     0
-    ],
-    "Sketch, Share, Solve": [
-     1,
-     0,
-     0
-    ],
-    "Skew": [
-     1,
-     0,
-     0
-    ],
-    "Spacerat Miner": [
-     2,
-     0,
-     0
-    ],
-    "Stream": [
-     2,
-     0,
-     0
-    ],
-    "Under the Castle": [
-     4,
-     0,
-     0
-    ],
-    "Yoyozo": [
-     1,
-     0,
-     0
-    ]
+    "A Balanced Brew": [1, 0, 0],
+    "A Joke That's Worth $0.99": [1, 0, 0],
+    "Casual Birder": [1, 0, 0],
+    "Crunky": [1, 0, 0],
+    "Eyeland": [2, 0, 0],
+    "Grand Tour Legends": [1, 0, 0],
+    "Gun Trails": [1, 0, 0],
+    "Legend of Etad": [1, 0, 0],
+    "Loopsy": [1, 0, 0],
+    "Mars After Midnight": [6, 0, 0],
+    "Mega Dystopia Micro Architect": [2, 0, 0],
+    "Oom": [1, 0, 0],
+    "P-Racing": [1, 0, 0],
+    "Post Hero": [1, 0, 0],
+    "Pullfrog Deluxe": [1, 0, 0],
+    "Ratcheteer": [3, 0, 0],
+    "Recommendation Dog!!": [1, 0, 0],
+    "Reel-istic Fishing": [2, 0, 0],
+    "Rendsword": [1, 0, 0],
+    "Resonant Tale": [2, 0, 0],
+    "Rocket Bytes": [1, 0, 0],
+    "Root Bear": [2, 0, 0],
+    "Saturday Edition": [1, 0, 0],
+    "Sketch, Share, Solve": [1, 0, 0],
+    "Skew": [1, 0, 0],
+    "Spacerat Miner": [2, 0, 0],
+    "Stream": [2, 0, 0],
+    "Under the Castle": [4, 0, 0],
+    "Yoyozo": [1, 0, 0]
    }
   },
   "1ix0nis": {
    "title": "Your top 5 games on playdate",
    "games": {
-    "A Balanced Brew": [
-     2,
-     0,
-     0
-    ],
-    "Bloom": [
-     4,
-     0,
-     0
-    ],
-    "Casual Birder": [
-     1,
-     0,
-     0
-    ],
-    "Core Fault": [
-     2,
-     0,
-     0
-    ],
-    "Crankin's Time Travel Adventure": [
-     3,
-     0,
-     0
-    ],
-    "Diora": [
-     1,
-     0,
-     0
-    ],
-    "Echo: The Oracle's Scroll": [
-     2,
-     0,
-     0
-    ],
-    "Executive Golf DX": [
-     1,
-     0,
-     0
-    ],
-    "Generations": [
-     2,
-     0,
-     0
-    ],
-    "Grand Tour Legends": [
-     1,
-     0,
-     0
-    ],
-    "Gravity Express": [
-     1,
-     0,
-     0
-    ],
-    "Hand of the Divine": [
-     1,
-     0,
-     0
-    ],
-    "Hyper Meteor": [
-     1,
-     0,
-     0
-    ],
-    "Labyrinth": [
-     1,
-     0,
-     0
-    ],
-    "Legend of Etad": [
-     1,
-     0,
-     0
-    ],
-    "Mars After Midnight": [
-     9,
-     0,
-     0
-    ],
-    "Medial": [
-     1,
-     0,
-     0
-    ],
-    "No Caddie Included": [
-     2,
-     0,
-     0
-    ],
-    "Oom": [
-     1,
-     0,
-     0
-    ],
-    "P-Racing": [
-     2,
-     0,
-     0
-    ],
-    "Pick Pack Pup": [
-     1,
-     0,
-     0
-    ],
-    "Propeller Rat": [
-     2,
-     0,
-     0
-    ],
-    "Pullfrog Deluxe": [
-     2,
-     0,
-     0
-    ],
-    "Ratcheteer": [
-     1,
-     0,
-     0
-    ],
-    "Reel-istic Fishing": [
-     6,
-     0,
-     0
-    ],
-    "Resonant Tale": [
-     1,
-     0,
-     0
-    ],
-    "Root Bear": [
-     2,
-     0,
-     0
-    ],
-    "Sasquatchers": [
-     1,
-     0,
-     0
-    ],
-    "Saturday Edition": [
-     4,
-     0,
-     0
-    ],
-    "Shift": [
-     2,
-     0,
-     0
-    ],
-    "Sketch, Share, Solve": [
-     1,
-     0,
-     0
-    ],
-    "Skwish": [
-     1,
-     0,
-     0
-    ],
-    "Skyward Battles": [
-     1,
-     0,
-     0
-    ],
-    "Slitherlink PD": [
-     1,
-     0,
-     0
-    ],
-    "Spacerat Miner": [
-     2,
-     0,
-     0
-    ],
-    "Sparrow Solitaire": [
-     1,
-     0,
-     0
-    ],
-    "Spilled Mushrooms": [
-     9,
-     0,
-     0
-    ],
-    "Spooky Squad": [
-     1,
-     0,
-     0
-    ],
-    "Star Sled": [
-     1,
-     0,
-     0
-    ],
-    "Suborbital Salvage": [
-     1,
-     0,
-     0
-    ],
-    "Summit": [
-     1,
-     0,
-     0
-    ],
-    "Tau": [
-     1,
-     0,
-     0
-    ],
-    "Trackminia": [
-     1,
-     0,
-     0
-    ],
-    "Treasure Chasers": [
-     1,
-     0,
-     0
-    ],
-    "Under the Castle": [
-     2,
-     0,
-     0
-    ],
-    "Voidblazers": [
-     2,
-     0,
-     0
-    ],
-    "Word Trip": [
-     1,
-     0,
-     0
-    ],
-    "Zero Zero: Perfect Stop": [
-     3,
-     0,
-     0
-    ],
-    "satOlite": [
-     4,
-     0,
-     0
-    ]
+    "A Balanced Brew": [2, 0, 0],
+    "Bloom": [4, 0, 0],
+    "Casual Birder": [1, 0, 0],
+    "Core Fault": [2, 0, 0],
+    "Crankin's Time Travel Adventure": [3, 0, 0],
+    "Diora": [1, 0, 0],
+    "Echo: The Oracle's Scroll": [2, 0, 0],
+    "Executive Golf DX": [1, 0, 0],
+    "Generations": [2, 0, 0],
+    "Grand Tour Legends": [1, 0, 0],
+    "Gravity Express": [1, 0, 0],
+    "Hand of the Divine": [1, 0, 0],
+    "Hyper Meteor": [1, 0, 0],
+    "Labyrinth": [1, 0, 0],
+    "Legend of Etad": [1, 0, 0],
+    "Mars After Midnight": [9, 0, 0],
+    "Medial": [1, 0, 0],
+    "No Caddie Included": [2, 0, 0],
+    "Oom": [1, 0, 0],
+    "P-Racing": [2, 0, 0],
+    "Pick Pack Pup": [1, 0, 0],
+    "Propeller Rat": [2, 0, 0],
+    "Pullfrog Deluxe": [2, 0, 0],
+    "Ratcheteer": [1, 0, 0],
+    "Reel-istic Fishing": [6, 0, 0],
+    "Resonant Tale": [1, 0, 0],
+    "Root Bear": [2, 0, 0],
+    "Sasquatchers": [1, 0, 0],
+    "Saturday Edition": [4, 0, 0],
+    "Shift": [2, 0, 0],
+    "Sketch, Share, Solve": [1, 0, 0],
+    "Skwish": [1, 0, 0],
+    "Skyward Battles": [1, 0, 0],
+    "Slitherlink PD": [1, 0, 0],
+    "Spacerat Miner": [2, 0, 0],
+    "Sparrow Solitaire": [1, 0, 0],
+    "Spilled Mushrooms": [9, 0, 0],
+    "Spooky Squad": [1, 0, 0],
+    "Star Sled": [1, 0, 0],
+    "Suborbital Salvage": [1, 0, 0],
+    "Summit": [1, 0, 0],
+    "Tau": [1, 0, 0],
+    "Trackminia": [1, 0, 0],
+    "Treasure Chasers": [1, 0, 0],
+    "Under the Castle": [2, 0, 0],
+    "Voidblazers": [2, 0, 0],
+    "Word Trip": [1, 0, 0],
+    "Zero Zero: Perfect Stop": [3, 0, 0],
+    "satOlite": [4, 0, 0]
    }
   },
   "16epe02": {
    "title": "Favorite catalogue games",
    "games": {
-    "A Balanced Brew": [
-     3,
-     0,
-     0
-    ],
-    "A Joke That's Worth $0.99": [
-     1,
-     1,
-     0
-    ],
-    "Carve Jr.": [
-     3,
-     0,
-     0
-    ],
-    "Casual Birder": [
-     1,
-     0,
-     0
-    ],
-    "Clash Cards": [
-     1,
-     0,
-     0
-    ],
-    "Core Fault": [
-     1,
-     0,
-     0
-    ],
-    "Down the Oubliette": [
-     1,
-     0,
-     0
-    ],
-    "Eyeland": [
-     1,
-     0,
-     0
-    ],
-    "Generations": [
-     1,
-     0,
-     0
-    ],
-    "Grand Tour Legends": [
-     1,
-     0,
-     0
-    ],
-    "Gravity Express": [
-     1,
-     0,
-     0
-    ],
-    "Gun Trails": [
-     1,
-     0,
-     0
-    ],
-    "Legend of Etad": [
-     1,
-     0,
-     0
-    ],
-    "Loopsy": [
-     1,
-     0,
-     0
-    ],
-    "P-Racing": [
-     2,
-     0,
-     0
-    ],
-    "Pick Pack Pup": [
-     1,
-     0,
-     0
-    ],
-    "Recommendation Dog!!": [
-     1,
-     0,
-     0
-    ],
-    "Skwish": [
-     1,
-     0,
-     0
-    ],
-    "Stream": [
-     1,
-     0,
-     0
-    ],
-    "Treasure Chasers": [
-     0,
-     1,
-     0
-    ],
-    "Whitewater Wipeout": [
-     1,
-     1,
-     0
-    ],
-    "Word Trip": [
-     1,
-     0,
-     0
-    ]
+    "A Balanced Brew": [3, 0, 0],
+    "A Joke That's Worth $0.99": [1, 1, 0],
+    "Carve Jr.": [3, 0, 0],
+    "Casual Birder": [1, 0, 0],
+    "Clash Cards": [1, 0, 0],
+    "Core Fault": [1, 0, 0],
+    "Down the Oubliette": [1, 0, 0],
+    "Eyeland": [1, 0, 0],
+    "Generations": [1, 0, 0],
+    "Grand Tour Legends": [1, 0, 0],
+    "Gravity Express": [1, 0, 0],
+    "Gun Trails": [1, 0, 0],
+    "Legend of Etad": [1, 0, 0],
+    "Loopsy": [1, 0, 0],
+    "P-Racing": [2, 0, 0],
+    "Pick Pack Pup": [1, 0, 0],
+    "Recommendation Dog!!": [1, 0, 0],
+    "Skwish": [1, 0, 0],
+    "Stream": [1, 0, 0],
+    "Treasure Chasers": [0, 1, 0],
+    "Whitewater Wipeout": [1, 1, 0],
+    "Word Trip": [1, 0, 0]
    }
   },
   "17viyjz": {
    "title": "Best games in Playdate?",
    "games": {
-    "A Balanced Brew": [
-     1,
-     0,
-     0
-    ],
-    "A Joke That's Worth $0.99": [
-     1,
-     1,
-     0
-    ],
-    "Bloom": [
-     2,
-     0,
-     0
-    ],
-    "Carve Jr.": [
-     2,
-     0,
-     0
-    ],
-    "Core Fault": [
-     1,
-     0,
-     0
-    ],
-    "Crankin's Time Travel Adventure": [
-     1,
-     0,
-     0
-    ],
-    "Eyeland": [
-     2,
-     0,
-     0
-    ],
-    "Grand Tour Legends": [
-     1,
-     0,
-     0
-    ],
-    "Hyper Meteor": [
-     1,
-     0,
-     0
-    ],
-    "IFO": [
-     1,
-     0,
-     0
-    ],
-    "Inventory Hero": [
-     2,
-     0,
-     0
-    ],
-    "P-Racing": [
-     1,
-     0,
-     0
-    ],
-    "Pick Pack Pup": [
-     1,
-     0,
-     0
-    ],
-    "Ratcheteer": [
-     2,
-     0,
-     0
-    ],
-    "Resonant Tale": [
-     2,
-     0,
-     0
-    ],
-    "Root Bear": [
-     1,
-     0,
-     0
-    ],
-    "Rowbot Rally": [
-     1,
-     0,
-     0
-    ],
-    "Sasquatchers": [
-     1,
-     0,
-     0
-    ],
-    "Saturday Edition": [
-     2,
-     0,
-     0
-    ],
-    "Skew": [
-     1,
-     0,
-     0
-    ],
-    "Slitherlink PD": [
-     1,
-     0,
-     0
-    ],
-    "Spacerat Miner": [
-     1,
-     0,
-     0
-    ],
-    "Sparrow Solitaire": [
-     1,
-     0,
-     0
-    ],
-    "Star Sled": [
-     3,
-     0,
-     0
-    ],
-    "Whitewater Wipeout": [
-     3,
-     0,
-     0
-    ],
-    "Word Trip": [
-     1,
-     0,
-     0
-    ],
-    "Zipper": [
-     3,
-     0,
-     0
-    ]
+    "A Balanced Brew": [1, 0, 0],
+    "A Joke That's Worth $0.99": [1, 1, 0],
+    "Bloom": [2, 0, 0],
+    "Carve Jr.": [2, 0, 0],
+    "Core Fault": [1, 0, 0],
+    "Crankin's Time Travel Adventure": [1, 0, 0],
+    "Eyeland": [2, 0, 0],
+    "Grand Tour Legends": [1, 0, 0],
+    "Hyper Meteor": [1, 0, 0],
+    "IFO": [1, 0, 0],
+    "Inventory Hero": [2, 0, 0],
+    "P-Racing": [1, 0, 0],
+    "Pick Pack Pup": [1, 0, 0],
+    "Ratcheteer": [2, 0, 0],
+    "Resonant Tale": [2, 0, 0],
+    "Root Bear": [1, 0, 0],
+    "Rowbot Rally": [1, 0, 0],
+    "Sasquatchers": [1, 0, 0],
+    "Saturday Edition": [2, 0, 0],
+    "Skew": [1, 0, 0],
+    "Slitherlink PD": [1, 0, 0],
+    "Spacerat Miner": [1, 0, 0],
+    "Sparrow Solitaire": [1, 0, 0],
+    "Star Sled": [3, 0, 0],
+    "Whitewater Wipeout": [3, 0, 0],
+    "Word Trip": [1, 0, 0],
+    "Zipper": [3, 0, 0]
    }
   },
   "1k4tosh": {
    "title": "Just ordered a Playdate. What games should I try out?",
    "games": {
-    "Angel Pop": [
-     2,
-     0,
-     0
-    ],
-    "Bloom": [
-     1,
-     0,
-     0
-    ],
-    "Castle Tintagel": [
-     1,
-     0,
-     0
-    ],
-    "Casual Birder": [
-     2,
-     0,
-     0
-    ],
-    "Crunky": [
-     1,
-     0,
-     0
-    ],
-    "Echo: The Oracle's Scroll": [
-     2,
-     0,
-     0
-    ],
-    "Executive Golf DX": [
-     1,
-     0,
-     0
-    ],
-    "Gun Trails": [
-     1,
-     0,
-     0
-    ],
-    "Hablet": [
-     1,
-     0,
-     0
-    ],
-    "Mars After Midnight": [
-     1,
-     0,
-     0
-    ],
-    "Pick Pack Pup": [
-     2,
-     0,
-     0
-    ],
-    "Pullfrog Deluxe": [
-     1,
-     0,
-     0
-    ],
-    "Reflections: Nightingale": [
-     1,
-     0,
-     0
-    ],
-    "Rendsword": [
-     1,
-     0,
-     0
-    ],
-    "Resonant Tale": [
-     1,
-     0,
-     0
-    ],
-    "Root Bear": [
-     3,
-     0,
-     0
-    ],
-    "Sketch, Share, Solve": [
-     1,
-     0,
-     0
-    ],
-    "Smolitaire": [
-     1,
-     0,
-     0
-    ],
-    "Spilled Mushrooms": [
-     6,
-     0,
-     0
-    ],
-    "Suborbital Salvage": [
-     1,
-     0,
-     0
-    ],
-    "Summit": [
-     2,
-     0,
-     0
-    ],
-    "Super Corporate Tax Evader": [
-     1,
-     0,
-     0
-    ],
-    "Tau": [
-     1,
-     0,
-     0
-    ],
-    "Trackminia": [
-     1,
-     0,
-     0
-    ],
-    "Under the Castle": [
-     3,
-     0,
-     0
-    ],
-    "Voidblazers": [
-     1,
-     0,
-     0
-    ],
-    "Zero Zero: Perfect Stop": [
-     1,
-     0,
-     0
-    ],
-    "Zipper": [
-     1,
-     0,
-     0
-    ],
-    "satOlite": [
-     1,
-     0,
-     0
-    ]
+    "Angel Pop": [2, 0, 0],
+    "Bloom": [1, 0, 0],
+    "Castle Tintagel": [1, 0, 0],
+    "Casual Birder": [2, 0, 0],
+    "Crunky": [1, 0, 0],
+    "Echo: The Oracle's Scroll": [2, 0, 0],
+    "Executive Golf DX": [1, 0, 0],
+    "Gun Trails": [1, 0, 0],
+    "Hablet": [1, 0, 0],
+    "Mars After Midnight": [1, 0, 0],
+    "Pick Pack Pup": [2, 0, 0],
+    "Pullfrog Deluxe": [1, 0, 0],
+    "Reflections: Nightingale": [1, 0, 0],
+    "Rendsword": [1, 0, 0],
+    "Resonant Tale": [1, 0, 0],
+    "Root Bear": [3, 0, 0],
+    "Sketch, Share, Solve": [1, 0, 0],
+    "Smolitaire": [1, 0, 0],
+    "Spilled Mushrooms": [6, 0, 0],
+    "Suborbital Salvage": [1, 0, 0],
+    "Summit": [2, 0, 0],
+    "Super Corporate Tax Evader": [1, 0, 0],
+    "Tau": [1, 0, 0],
+    "Trackminia": [1, 0, 0],
+    "Under the Castle": [3, 0, 0],
+    "Voidblazers": [1, 0, 0],
+    "Zero Zero: Perfect Stop": [1, 0, 0],
+    "Zipper": [1, 0, 0],
+    "satOlite": [1, 0, 0]
    }
   },
   "13j56km": {
    "title": "New Playdate owner! Recommended me some games",
    "games": {
-    "A Balanced Brew": [
-     1,
-     0,
-     0
-    ],
-    "A Joke That's Worth $0.99": [
-     1,
-     0,
-     0
-    ],
-    "Bloom": [
-     1,
-     0,
-     0
-    ],
-    "Carve Jr.": [
-     1,
-     0,
-     0
-    ],
-    "Castle Helios": [
-     1,
-     0,
-     0
-    ],
-    "Celeste Classic": [
-     3,
-     0,
-     0
-    ],
-    "Core Fault": [
-     1,
-     0,
-     0
-    ],
-    "Crankin's Time Travel Adventure": [
-     2,
-     0,
-     0
-    ],
-    "Down the Oubliette": [
-     1,
-     0,
-     0
-    ],
-    "Eyeland": [
-     1,
-     0,
-     0
-    ],
-    "Generations": [
-     2,
-     0,
-     0
-    ],
-    "Grand Tour Legends": [
-     1,
-     0,
-     0
-    ],
-    "Gravity Express": [
-     1,
-     0,
-     0
-    ],
-    "Grimoire": [
-     1,
-     0,
-     0
-    ],
-    "Saturday Edition": [
-     1,
-     0,
-     0
-    ],
-    "Sketch, Share, Solve": [
-     2,
-     0,
-     0
-    ],
-    "Slitherlink PD": [
-     1,
-     0,
-     0
-    ],
-    "Sparrow Solitaire": [
-     4,
-     0,
-     0
-    ],
-    "Star Sled": [
-     1,
-     0,
-     0
-    ],
-    "Stream": [
-     1,
-     0,
-     0
-    ],
-    "Word Trip": [
-     1,
-     0,
-     0
-    ],
-    "Zipper": [
-     1,
-     0,
-     0
-    ]
+    "A Balanced Brew": [1, 0, 0],
+    "A Joke That's Worth $0.99": [1, 0, 0],
+    "Bloom": [1, 0, 0],
+    "Carve Jr.": [1, 0, 0],
+    "Castle Helios": [1, 0, 0],
+    "Celeste Classic": [3, 0, 0],
+    "Core Fault": [1, 0, 0],
+    "Crankin's Time Travel Adventure": [2, 0, 0],
+    "Down the Oubliette": [1, 0, 0],
+    "Eyeland": [1, 0, 0],
+    "Generations": [2, 0, 0],
+    "Grand Tour Legends": [1, 0, 0],
+    "Gravity Express": [1, 0, 0],
+    "Grimoire": [1, 0, 0],
+    "Saturday Edition": [1, 0, 0],
+    "Sketch, Share, Solve": [2, 0, 0],
+    "Slitherlink PD": [1, 0, 0],
+    "Sparrow Solitaire": [4, 0, 0],
+    "Star Sled": [1, 0, 0],
+    "Stream": [1, 0, 0],
+    "Word Trip": [1, 0, 0],
+    "Zipper": [1, 0, 0]
    }
   },
   "1himmfa": {
    "title": "My PlayDate arrives today.  What are the absolute must play games?",
    "games": {
-    "A Balanced Brew": [
-     3,
-     0,
-     0
-    ],
-    "Bloom": [
-     2,
-     0,
-     0
-    ],
-    "Bwirds": [
-     1,
-     0,
-     0
-    ],
-    "Castle Helios": [
-     1,
-     0,
-     0
-    ],
-    "Casual Birder": [
-     3,
-     0,
-     0
-    ],
-    "Core Fault": [
-     1,
-     0,
-     0
-    ],
-    "Crankin's Time Travel Adventure": [
-     1,
-     0,
-     0
-    ],
-    "Crunky": [
-     1,
-     0,
-     0
-    ],
-    "Deep Space Dapper Squad": [
-     1,
-     0,
-     0
-    ],
-    "Echo: The Oracle's Scroll": [
-     2,
-     0,
-     0
-    ],
-    "Grand Tour Legends": [
-     1,
-     0,
-     0
-    ],
-    "Gravity Express": [
-     2,
-     0,
-     0
-    ],
-    "Gun Trails": [
-     1,
-     0,
-     0
-    ],
-    "Labyrinth": [
-     1,
-     0,
-     0
-    ],
-    "Mars After Midnight": [
-     7,
-     1,
-     1
-    ],
-    "Mega Dystopia Micro Architect": [
-     1,
-     0,
-     0
-    ],
-    "Omaze": [
-     1,
-     0,
-     0
-    ],
-    "Pick Pack Pup": [
-     2,
-     0,
-     0
-    ],
-    "Propeller Rat": [
-     1,
-     0,
-     0
-    ],
-    "Pullfrog Deluxe": [
-     1,
-     0,
-     0
-    ],
-    "Ratcheteer": [
-     3,
-     0,
-     0
-    ],
-    "Reel-istic Fishing": [
-     1,
-     0,
-     0
-    ],
-    "Reflections: Nightingale": [
-     1,
-     0,
-     0
-    ],
-    "Rendsword": [
-     1,
-     0,
-     0
-    ],
-    "Root Bear": [
-     2,
-     0,
-     0
-    ],
-    "Rowbot Rally": [
-     1,
-     0,
-     0
-    ],
-    "Saturday Edition": [
-     3,
-     0,
-     0
-    ],
-    "Skwish": [
-     1,
-     0,
-     0
-    ],
-    "Skyward Battles": [
-     1,
-     0,
-     0
-    ],
-    "Smolitaire": [
-     1,
-     0,
-     0
-    ],
-    "Spellcorked!": [
-     1,
-     0,
-     0
-    ],
-    "Spilled Mushrooms": [
-     6,
-     0,
-     0
-    ],
-    "Star Sled": [
-     1,
-     0,
-     0
-    ],
-    "Summit": [
-     1,
-     0,
-     0
-    ],
-    "Super Corporate Tax Evader": [
-     1,
-     0,
-     0
-    ],
-    "Under the Castle": [
-     2,
-     0,
-     0
-    ],
-    "Word Trip": [
-     1,
-     0,
-     0
-    ],
-    "Zipper": [
-     1,
-     0,
-     0
-    ]
+    "A Balanced Brew": [3, 0, 0],
+    "Bloom": [2, 0, 0],
+    "Bwirds": [1, 0, 0],
+    "Castle Helios": [1, 0, 0],
+    "Casual Birder": [3, 0, 0],
+    "Core Fault": [1, 0, 0],
+    "Crankin's Time Travel Adventure": [1, 0, 0],
+    "Crunky": [1, 0, 0],
+    "Deep Space Dapper Squad": [1, 0, 0],
+    "Echo: The Oracle's Scroll": [2, 0, 0],
+    "Grand Tour Legends": [1, 0, 0],
+    "Gravity Express": [2, 0, 0],
+    "Gun Trails": [1, 0, 0],
+    "Labyrinth": [1, 0, 0],
+    "Mars After Midnight": [7, 1, 1],
+    "Mega Dystopia Micro Architect": [1, 0, 0],
+    "Omaze": [1, 0, 0],
+    "Pick Pack Pup": [2, 0, 0],
+    "Propeller Rat": [1, 0, 0],
+    "Pullfrog Deluxe": [1, 0, 0],
+    "Ratcheteer": [3, 0, 0],
+    "Reel-istic Fishing": [1, 0, 0],
+    "Reflections: Nightingale": [1, 0, 0],
+    "Rendsword": [1, 0, 0],
+    "Root Bear": [2, 0, 0],
+    "Rowbot Rally": [1, 0, 0],
+    "Saturday Edition": [3, 0, 0],
+    "Skwish": [1, 0, 0],
+    "Skyward Battles": [1, 0, 0],
+    "Smolitaire": [1, 0, 0],
+    "Spellcorked!": [1, 0, 0],
+    "Spilled Mushrooms": [6, 0, 0],
+    "Star Sled": [1, 0, 0],
+    "Summit": [1, 0, 0],
+    "Super Corporate Tax Evader": [1, 0, 0],
+    "Under the Castle": [2, 0, 0],
+    "Word Trip": [1, 0, 0],
+    "Zipper": [1, 0, 0]
    }
   },
   "1ltbzql": {
    "title": "is season 2 worth it? how many games is there?",
    "games": {
-    "Black Hole Havoc": [
-     1,
-     0,
-     0
-    ],
-    "Blippo+": [
-     3,
-     1,
-     0
-    ],
-    "Casual Birder": [
-     2,
-     0,
-     0
-    ],
-    "CatchaDiablos": [
-     1,
-     0,
-     0
-    ],
-    "Dig! Dig! Dino!": [
-     4,
-     0,
-     0
-    ],
-    "Eyeland": [
-     1,
-     0,
-     0
-    ],
-    "Fulcrum Defender": [
-     5,
-     0,
-     0
-    ],
-    "Long Puppy": [
-     1,
-     0,
-     0
-    ],
-    "Otto's Galactic Groove!!": [
-     3,
-     0,
-     0
-    ],
-    "Ratcheteer": [
-     1,
-     0,
-     0
-    ],
-    "Root Bear": [
-     1,
-     0,
-     0
-    ],
-    "Saturday Edition": [
-     2,
-     0,
-     0
-    ],
-    "Taria & Como": [
-     1,
-     0,
-     0
-    ],
-    "The Keyper": [
-     1,
-     0,
-     0
-    ],
-    "The Whiteout": [
-     3,
-     0,
-     0
-    ],
-    "Tiny Turnip": [
-     4,
-     0,
-     0
-    ],
-    "Wheelsprung": [
-     1,
-     0,
-     0
-    ]
+    "Black Hole Havoc": [1, 0, 0],
+    "Blippo+": [3, 1, 0],
+    "Casual Birder": [2, 0, 0],
+    "CatchaDiablos": [1, 0, 0],
+    "Dig! Dig! Dino!": [4, 0, 0],
+    "Eyeland": [1, 0, 0],
+    "Fulcrum Defender": [5, 0, 0],
+    "Long Puppy": [1, 0, 0],
+    "Otto's Galactic Groove!!": [3, 0, 0],
+    "Ratcheteer": [1, 0, 0],
+    "Root Bear": [1, 0, 0],
+    "Saturday Edition": [2, 0, 0],
+    "Taria & Como": [1, 0, 0],
+    "The Keyper": [1, 0, 0],
+    "The Whiteout": [3, 0, 0],
+    "Tiny Turnip": [4, 0, 0],
+    "Wheelsprung": [1, 0, 0]
    }
   },
   "1ls5zao": {
    "title": "Your Top 3 Season 2 Games",
    "games": {
-    "Black Hole Havoc": [
-     2,
-     0,
-     0
-    ],
-    "Blippo+": [
-     6,
-     0,
-     0
-    ],
-    "CatchaDiablos": [
-     1,
-     0,
-     0
-    ],
-    "Chance's Lucky Escape": [
-     2,
-     0,
-     0
-    ],
-    "Dig! Dig! Dino!": [
-     10,
-     1,
-     0
-    ],
-    "Fulcrum Defender": [
-     10,
-     0,
-     0
-    ],
-    "Long Puppy": [
-     4,
-     0,
-     0
-    ],
-    "Otto's Galactic Groove!!": [
-     6,
-     0,
-     0
-    ],
-    "Saturday Edition": [
-     2,
-     0,
-     0
-    ],
-    "Taria & Como": [
-     3,
-     0,
-     0
-    ],
-    "The Whiteout": [
-     4,
-     0,
-     0
-    ],
-    "Tiny Turnip": [
-     8,
-     0,
-     0
-    ],
-    "Wheelsprung": [
-     1,
-     0,
-     0
-    ]
+    "Black Hole Havoc": [2, 0, 0],
+    "Blippo+": [6, 0, 0],
+    "CatchaDiablos": [1, 0, 0],
+    "Chance's Lucky Escape": [2, 0, 0],
+    "Dig! Dig! Dino!": [10, 1, 0],
+    "Fulcrum Defender": [10, 0, 0],
+    "Long Puppy": [4, 0, 0],
+    "Otto's Galactic Groove!!": [6, 0, 0],
+    "Saturday Edition": [2, 0, 0],
+    "Taria & Como": [3, 0, 0],
+    "The Whiteout": [4, 0, 0],
+    "Tiny Turnip": [8, 0, 0],
+    "Wheelsprung": [1, 0, 0]
    }
   },
   "1m0ktsf": {
    "title": "My capsule reviews of all Season 2 games",
    "games": {
-    "Black Hole Havoc": [
-     1,
-     0,
-     0
-    ],
-    "Blippo+": [
-     0,
-     1,
-     0
-    ],
-    "Boogie Loops": [
-     0,
-     0,
-     1
-    ],
-    "CatchaDiablos": [
-     1,
-     0,
-     0
-    ],
-    "Chance's Lucky Escape": [
-     1,
-     1,
-     0
-    ],
-    "Crankin's Time Travel Adventure": [
-     1,
-     0,
-     0
-    ],
-    "Dig! Dig! Dino!": [
-     2,
-     2,
-     0
-    ],
-    "Fulcrum Defender": [
-     1,
-     0,
-     0
-    ],
-    "Long Puppy": [
-     1,
-     0,
-     0
-    ],
-    "Otto's Galactic Groove!!": [
-     1,
-     0,
-     0
-    ],
-    "Rowbot Rally": [
-     1,
-     0,
-     0
-    ],
-    "Saturday Edition": [
-     1,
-     0,
-     0
-    ],
-    "Shadowgate PD": [
-     0,
-     1,
-     0
-    ],
-    "Taria & Como": [
-     1,
-     0,
-     0
-    ],
-    "The Whiteout": [
-     1,
-     1,
-     0
-    ],
-    "Tiny Turnip": [
-     1,
-     0,
-     0
-    ],
-    "Up in Smoke": [
-     0,
-     0,
-     1
-    ],
-    "Wheelsprung": [
-     1,
-     0,
-     0
-    ]
+    "Black Hole Havoc": [1, 0, 0],
+    "Blippo+": [0, 1, 0],
+    "Boogie Loops": [0, 0, 1],
+    "CatchaDiablos": [1, 0, 0],
+    "Chance's Lucky Escape": [1, 1, 0],
+    "Crankin's Time Travel Adventure": [1, 0, 0],
+    "Dig! Dig! Dino!": [2, 2, 0],
+    "Fulcrum Defender": [1, 0, 0],
+    "Long Puppy": [1, 0, 0],
+    "Otto's Galactic Groove!!": [1, 0, 0],
+    "Rowbot Rally": [1, 0, 0],
+    "Saturday Edition": [1, 0, 0],
+    "Shadowgate PD": [0, 1, 0],
+    "Taria & Como": [1, 0, 0],
+    "The Whiteout": [1, 1, 0],
+    "Tiny Turnip": [1, 0, 0],
+    "Up in Smoke": [0, 0, 1],
+    "Wheelsprung": [1, 0, 0]
    }
   },
   "1ysvmxc": {
    "title": "Which Season should I choose?",
    "games": {
-    "Black Hole Havoc": [
-     1,
-     0,
-     0
-    ],
-    "Blippo+": [
-     2,
-     0,
-     0
-    ],
-    "Bonkhope": [
-     2,
-     0,
-     0
-    ],
-    "CatchaDiablos": [
-     1,
-     0,
-     0
-    ],
-    "Dig! Dig! Dino!": [
-     2,
-     0,
-     0
-    ],
-    "Fulcrum Defender": [
-     3,
-     0,
-     0
-    ],
-    "Gloom Gate": [
-     1,
-     0,
-     0
-    ],
-    "Hellevator": [
-     1,
-     0,
-     0
-    ],
-    "Otto's Galactic Groove!!": [
-     1,
-     0,
-     0
-    ],
-    "Soggy Froggy": [
-     1,
-     0,
-     0
-    ],
-    "Taria & Como": [
-     2,
-     0,
-     0
-    ],
-    "Tiny Turnip": [
-     3,
-     0,
-     0
-    ],
-    "Wheelsprung": [
-     1,
-     0,
-     0
-    ],
-    "houm": [
-     1,
-     0,
-     0
-    ]
+    "Black Hole Havoc": [1, 0, 0],
+    "Blippo+": [2, 0, 0],
+    "Bonkhope": [2, 0, 0],
+    "CatchaDiablos": [1, 0, 0],
+    "Dig! Dig! Dino!": [2, 0, 0],
+    "Fulcrum Defender": [3, 0, 0],
+    "Gloom Gate": [1, 0, 0],
+    "Hellevator": [1, 0, 0],
+    "Otto's Galactic Groove!!": [1, 0, 0],
+    "Soggy Froggy": [1, 0, 0],
+    "Taria & Como": [2, 0, 0],
+    "Tiny Turnip": [3, 0, 0],
+    "Wheelsprung": [1, 0, 0],
+    "houm": [1, 0, 0]
    }
   },
   "1l59jqt": {
    "title": "Season two, drop two",
    "games": {
-    "Saturday Edition": [
-     3,
-     0,
-     1
-    ],
-    "The Whiteout": [
-     2,
-     1,
-     0
-    ],
-    "Wheelsprung": [
-     3,
-     0,
-     0
-    ]
+    "Saturday Edition": [3, 0, 1],
+    "The Whiteout": [2, 1, 0],
+    "Wheelsprung": [3, 0, 0]
    }
   },
   "11ncbwa": {
    "title": "I bought and reviewed every Catalog game",
    "games": {
-    "A Joke That's Worth $0.99": [
-     2,
-     1,
-     0
-    ],
-    "Carve Jr.": [
-     1,
-     0,
-     0
-    ],
-    "Direct Drive": [
-     1,
-     0,
-     0
-    ],
-    "Grand Tour Legends": [
-     1,
-     0,
-     0
-    ],
-    "Recommendation Dog!!": [
-     1,
-     0,
-     0
-    ],
-    "Skew": [
-     1,
-     0,
-     0
-    ],
-    "Tapeworm Disco Puzzle": [
-     1,
-     0,
-     0
-    ]
+    "A Joke That's Worth $0.99": [2, 1, 0],
+    "Carve Jr.": [1, 0, 0],
+    "Direct Drive": [1, 0, 0],
+    "Grand Tour Legends": [1, 0, 0],
+    "Recommendation Dog!!": [1, 0, 0],
+    "Skew": [1, 0, 0],
+    "Tapeworm Disco Puzzle": [1, 0, 0]
    }
   },
   "1svjs5v": {
    "title": "Best games since this time last year...",
    "games": {
-    "A Fool's Errand": [
-     1,
-     1,
-     0
-    ],
-    "Devils on the Moon Pinball": [
-     8,
-     0,
-     0
-    ],
-    "Diora": [
-     2,
-     0,
-     0
-    ],
-    "Hablet": [
-     1,
-     0,
-     0
-    ],
-    "Outside Parties": [
-     1,
-     0,
-     0
-    ],
-    "Overseer": [
-     1,
-     0,
-     0
-    ],
-    "Ribbit Rogue": [
-     1,
-     1,
-     0
-    ],
-    "Zero Zero: Perfect Stop": [
-     1,
-     0,
-     0
-    ]
+    "A Fool's Errand": [1, 1, 0],
+    "Devils on the Moon Pinball": [8, 0, 0],
+    "Diora": [2, 0, 0],
+    "Hablet": [1, 0, 0],
+    "Outside Parties": [1, 0, 0],
+    "Overseer": [1, 0, 0],
+    "Ribbit Rogue": [1, 1, 0],
+    "Zero Zero: Perfect Stop": [1, 0, 0]
    }
   },
   "1t67zkx": {
    "title": "Cool Uncle's Corner: 13 Playdate Games to Check Out!",
    "games": {
-    "Outside Parties": [
-     1,
-     0,
-     0
-    ]
+    "Outside Parties": [1, 0, 0]
    }
   },
   "1httunq": {
    "title": "What are the best newer games to come out for playdate?",
    "games": {
-    "Bwirds": [
-     3,
-     0,
-     0
-    ],
-    "Echo: The Oracle's Scroll": [
-     2,
-     0,
-     0
-    ],
-    "Labyrinth": [
-     1,
-     0,
-     0
-    ],
-    "Spilled Mushrooms": [
-     2,
-     0,
-     0
-    ],
-    "Spooky Squad": [
-     2,
-     0,
-     0
-    ],
-    "Under the Castle": [
-     1,
-     0,
-     0
-    ],
-    "Voidblazers": [
-     1,
-     0,
-     0
-    ],
-    "Wirewalk": [
-     2,
-     0,
-     0
-    ],
-    "Zero Zero: Perfect Stop": [
-     1,
-     0,
-     0
-    ]
+    "Bwirds": [3, 0, 0],
+    "Echo: The Oracle's Scroll": [2, 0, 0],
+    "Labyrinth": [1, 0, 0],
+    "Spilled Mushrooms": [2, 0, 0],
+    "Spooky Squad": [2, 0, 0],
+    "Under the Castle": [1, 0, 0],
+    "Voidblazers": [1, 0, 0],
+    "Wirewalk": [2, 0, 0],
+    "Zero Zero: Perfect Stop": [1, 0, 0]
    }
   },
   "1pwl6is": {
    "title": "I ordered a playdate...now i wait, but what are some must play games?",
    "games": {
-    "Carve Jr.": [
-     1,
-     0,
-     0
-    ],
-    "Dig! Dig! Dino!": [
-     1,
-     0,
-     0
-    ],
-    "Grimoire": [
-     1,
-     0,
-     0
-    ],
-    "Hablet": [
-     2,
-     0,
-     0
-    ],
-    "Hyper Meteor": [
-     1,
-     0,
-     0
-    ],
-    "Loopsy": [
-     1,
-     0,
-     0
-    ],
-    "Mars After Midnight": [
-     3,
-     1,
-     0
-    ],
-    "Medial": [
-     1,
-     0,
-     0
-    ],
-    "Mega Dystopia Micro Architect": [
-     1,
-     0,
-     0
-    ],
-    "Outside Parties": [
-     1,
-     0,
-     0
-    ],
-    "Overseer": [
-     1,
-     0,
-     0
-    ],
-    "Pick Pack Pup": [
-     2,
-     0,
-     0
-    ],
-    "Pullfrog Deluxe": [
-     2,
-     0,
-     0
-    ],
-    "Reel-istic Fishing": [
-     2,
-     0,
-     0
-    ],
-    "Resonant Tale": [
-     1,
-     0,
-     0
-    ],
-    "Root Bear": [
-     4,
-     0,
-     0
-    ],
-    "Rowbot Rally": [
-     1,
-     0,
-     0
-    ],
-    "Saturday Edition": [
-     2,
-     0,
-     0
-    ],
-    "Spacerat Miner": [
-     1,
-     0,
-     0
-    ],
-    "Sparrow Solitaire": [
-     1,
-     0,
-     0
-    ],
-    "Spilled Mushrooms": [
-     5,
-     0,
-     0
-    ],
-    "Star Sled": [
-     1,
-     0,
-     0
-    ],
-    "The Keyper": [
-     1,
-     0,
-     0
-    ],
-    "Under the Castle": [
-     1,
-     0,
-     0
-    ],
-    "Zipper": [
-     1,
-     0,
-     0
-    ],
-    "satOlite": [
-     1,
-     0,
-     0
-    ]
+    "Carve Jr.": [1, 0, 0],
+    "Dig! Dig! Dino!": [1, 0, 0],
+    "Grimoire": [1, 0, 0],
+    "Hablet": [2, 0, 0],
+    "Hyper Meteor": [1, 0, 0],
+    "Loopsy": [1, 0, 0],
+    "Mars After Midnight": [3, 1, 0],
+    "Medial": [1, 0, 0],
+    "Mega Dystopia Micro Architect": [1, 0, 0],
+    "Outside Parties": [1, 0, 0],
+    "Overseer": [1, 0, 0],
+    "Pick Pack Pup": [2, 0, 0],
+    "Pullfrog Deluxe": [2, 0, 0],
+    "Reel-istic Fishing": [2, 0, 0],
+    "Resonant Tale": [1, 0, 0],
+    "Root Bear": [4, 0, 0],
+    "Rowbot Rally": [1, 0, 0],
+    "Saturday Edition": [2, 0, 0],
+    "Spacerat Miner": [1, 0, 0],
+    "Sparrow Solitaire": [1, 0, 0],
+    "Spilled Mushrooms": [5, 0, 0],
+    "Star Sled": [1, 0, 0],
+    "The Keyper": [1, 0, 0],
+    "Under the Castle": [1, 0, 0],
+    "Zipper": [1, 0, 0],
+    "satOlite": [1, 0, 0]
    }
   },
   "1hsvllv": {
    "title": "The best Playdate games for 2025",
    "games": {
-    "Spilled Mushrooms": [
-     3,
-     0,
-     0
-    ]
+    "Spilled Mushrooms": [3, 0, 0]
    }
   },
   "1x195af": {
    "title": "Season 3 is here! What do we think?",
    "games": {
-    "Devils on the Moon Pinball": [
-     1,
-     0,
-     0
-    ],
-    "Gloom Gate": [
-     15,
-     2,
-     0
-    ],
-    "Root Bear": [
-     4,
-     0,
-     0
-    ],
-    "Soggy Froggy": [
-     9,
-     3,
-     1
-    ],
-    "Whitewater Wipeout": [
-     1,
-     0,
-     0
-    ]
+    "Devils on the Moon Pinball": [1, 0, 0],
+    "Gloom Gate": [15, 2, 0],
+    "Root Bear": [4, 0, 0],
+    "Soggy Froggy": [9, 3, 1],
+    "Whitewater Wipeout": [1, 0, 0]
+   }
+  },
+  "1unts3d": {
+   "title": "Favorite games!",
+   "games": {
+    "A Fool's Errand": [1, 0, 0],
+    "Black Hole Havoc": [1, 0, 0],
+    "Bloom": [2, 0, 0],
+    "Bwirds": [1, 0, 0],
+    "Casual Birder": [1, 0, 0],
+    "Core Fault": [4, 0, 0],
+    "Crank Tanks": [1, 0, 0],
+    "Demon Quest '85": [1, 0, 0],
+    "Devils on the Moon Pinball": [2, 0, 0],
+    "Dig! Dig! Dino!": [1, 0, 0],
+    "Down the Oubliette": [1, 0, 0],
+    "Flipper Lifter": [1, 0, 0],
+    "Fulcrum Defender": [1, 0, 0],
+    "Generations": [1, 0, 0],
+    "Gravity Express": [1, 0, 0],
+    "Office Chair Curling": [1, 0, 0],
+    "OneBit PacMan": [1, 0, 0],
+    "Pick Pack Pup": [1, 0, 0],
+    "PointlessQuest": [1, 0, 0],
+    "Pullfrog Deluxe": [1, 0, 0],
+    "Resonant Tale": [1, 0, 0],
+    "Root Bear": [1, 0, 0],
+    "Shining Gadget": [1, 0, 0],
+    "Skew": [1, 0, 0],
+    "Skwish": [1, 0, 0],
+    "Sparrow Solitaire": [2, 0, 0],
+    "Spilled Mushrooms": [2, 0, 0],
+    "Tapeworm Disco Puzzle": [1, 0, 0],
+    "Taria & Como": [1, 0, 0],
+    "The Whiteout": [1, 0, 0],
+    "Tiny Turnip": [1, 0, 0],
+    "Under the Castle": [1, 0, 0],
+    "You Cannot Go Back!": [1, 0, 0]
+   }
+  },
+  "1cuu8z7": {
+   "title": "Top 25 Playdate Games",
+   "games": {
+    "Core Fault": [1, 0, 0],
+    "Eyeland": [1, 0, 0],
+    "Executive Golf DX": [1, 0, 0],
+    "Generations": [1, 0, 0],
+    "Grand Tour Legends": [1, 0, 0],
+    "Gun Trails": [1, 0, 0],
+    "Hyper Meteor": [1, 0, 0],
+    "IFO": [1, 0, 0],
+    "Mars After Midnight": [1, 0, 0],
+    "Mega Dystopia Micro Architect": [1, 0, 0],
+    "P-Racing": [1, 0, 0],
+    "Pick Pack Pup": [1, 0, 0],
+    "Post Hero": [1, 0, 0],
+    "Pullfrog Deluxe": [1, 0, 0],
+    "Ratcheteer": [1, 0, 0],
+    "Reel-istic Fishing": [2, 0, 0],
+    "Resonant Tale": [2, 0, 0],
+    "Root Bear": [1, 0, 0],
+    "Slitherlink PD": [1, 0, 0],
+    "Sparrow Solitaire": [1, 0, 0],
+    "Spacerat Miner": [2, 0, 0],
+    "Star Sled": [1, 0, 0],
+    "Tau": [1, 0, 0],
+    "Under the Castle": [2, 0, 0],
+    "Up in Smoke": [1, 0, 0],
+    "b360": [1, 0, 0]
+   }
+  },
+  "17xtvtb": {
+   "title": "What is your favorite game on the playdate?",
+   "games": {
+    "A Balanced Brew": [2, 0, 0],
+    "Bloom": [2, 0, 0],
+    "Casual Birder": [2, 0, 0],
+    "Combi Pool": [1, 0, 0],
+    "Crankin's Time Travel Adventure": [1, 0, 0],
+    "Direct Drive": [2, 0, 0],
+    "Eyeland": [1, 0, 0],
+    "Flipper Lifter": [1, 0, 0],
+    "Legend of Etad": [1, 0, 0],
+    "P-Racing": [1, 0, 0],
+    "Pick Pack Pup": [3, 0, 0],
+    "Questy Chess": [1, 0, 0],
+    "Root Bear": [1, 0, 0],
+    "Saturday Edition": [1, 0, 0],
+    "Sketch, Share, Solve": [1, 0, 0],
+    "Slitherlink PD": [1, 0, 0],
+    "Spacerat Miner": [1, 0, 0],
+    "Super Corporate Tax Evader": [1, 0, 0],
+    "Whitewater Wipeout": [4, 0, 0],
+    "Zipper": [1, 1, 0]
+   }
+  },
+  "16i9gfo": {
+   "title": "What are the must-have games?",
+   "games": {
+    "A Balanced Brew": [3, 0, 0],
+    "Binairo": [1, 0, 0],
+    "Bloom": [1, 0, 0],
+    "Core Fault": [1, 0, 0],
+    "Crank Tanks": [2, 0, 0],
+    "Eyeland": [1, 0, 0],
+    "Gun Trails": [1, 1, 0],
+    "Legend of Etad": [1, 0, 0],
+    "Mars After Midnight": [1, 0, 0],
+    "P-Racing": [3, 0, 0],
+    "Pocket Pets!": [1, 0, 0],
+    "Reel-istic Fishing": [1, 0, 0],
+    "Resonant Tale": [1, 0, 0],
+    "Saturday Edition": [1, 0, 0],
+    "Sketch, Share, Solve": [1, 0, 0],
+    "Skew": [1, 0, 0],
+    "Skwish": [1, 0, 0],
+    "Soko": [1, 0, 0],
+    "The Keyper": [2, 0, 0],
+    "Under the Castle": [1, 0, 0]
+   }
+  },
+  "16nalt1": {
+   "title": "Favorite games so far?",
+   "games": {
+    "A Balanced Brew": [3, 0, 0],
+    "A Joke That's Worth $0.99": [1, 0, 0],
+    "Bloom": [1, 0, 0],
+    "Cat World": [1, 0, 0],
+    "Crankin's Time Travel Adventure": [1, 0, 0],
+    "Demon Quest '85": [1, 0, 0],
+    "Echoic Memory": [1, 0, 0],
+    "Eyeland": [1, 0, 0],
+    "France Horn": [1, 0, 0],
+    "Grand Tour Legends": [1, 0, 0],
+    "Gravity Express": [1, 0, 0],
+    "Hyper Meteor": [1, 0, 0],
+    "Legend of Etad": [1, 0, 0],
+    "Pick Pack Pup": [1, 0, 0],
+    "Questy Chess": [1, 0, 0],
+    "Ratcheteer": [2, 0, 0],
+    "Resonant Tale": [2, 0, 0],
+    "Saturday Edition": [2, 0, 0],
+    "Skew": [1, 0, 0],
+    "Skwish": [1, 0, 0],
+    "Tapeworm Disco Puzzle": [1, 0, 0],
+    "Whitewater Wipeout": [2, 0, 0]
+   }
+  },
+  "1hbpc3y": {
+   "title": "Game Recommendations",
+   "games": {
+    "Casual Birder": [2, 0, 0],
+    "Lost Your Marbles": [1, 0, 0],
+    "Mars After Midnight": [1, 1, 0],
+    "Pullfrog Deluxe": [1, 0, 0],
+    "Saturday Edition": [1, 0, 0],
+    "The Keyper": [2, 0, 0]
+   }
+  },
+  "167a5lz": {
+   "title": "Just received it! Game recommendations?",
+   "games": {
+    "Baseball Brat Badventure": [1, 0, 0],
+    "Bloom": [1, 0, 0],
+    "Celeste Classic": [1, 0, 0],
+    "Core Fault": [2, 0, 0],
+    "Direct Drive": [1, 0, 0],
+    "Eyeland": [1, 0, 0],
+    "Flipper Lifter": [1, 0, 0],
+    "Gun Trails": [1, 0, 0],
+    "Pocket Pets!": [1, 0, 0],
+    "Rainblocks": [1, 0, 0],
+    "Recommendation Dog!!": [1, 0, 0],
+    "Rocket Bytes": [1, 0, 0],
+    "Stars of the Screen": [1, 0, 0],
+    "Whitewater Wipeout": [2, 0, 0]
+   }
+  },
+  "1g2zmvz": {
+   "title": "Game recommendations",
+   "games": {
+    "Binairo": [1, 0, 0],
+    "Generations": [1, 0, 0],
+    "Grimoire": [1, 0, 0],
+    "Loopsy": [1, 0, 0],
+    "Pullfrog Deluxe": [1, 0, 0],
+    "Rainblocks": [1, 0, 0],
+    "Skwish": [1, 0, 0],
+    "Spilled Mushrooms": [6, 0, 0],
+    "Stream": [1, 0, 0],
+    "Tapeworm Disco Puzzle": [1, 0, 0]
+   }
+  },
+  "1fbfc2j": {
+   "title": "Games Recommendations",
+   "games": {
+    "Angel Pop": [2, 0, 0],
+    "Casual Birder": [1, 0, 0],
+    "Gun Trails": [2, 0, 0],
+    "Labyrinth": [1, 0, 0],
+    "Whitewater Wipeout": [1, 0, 0],
+    "Zero Zero: Perfect Stop": [1, 0, 0]
+   }
+  },
+  "1dsap7f": {
+   "title": "Looking for --specific-- game recommendations",
+   "games": {
+    "Along Came a Spider": [0, 1, 0],
+    "Angel Pop": [2, 0, 0],
+    "Bloom": [1, 0, 0],
+    "Casual Birder": [1, 0, 0],
+    "Eyeland": [1, 0, 0],
+    "Gun Trails": [2, 0, 0],
+    "Life's Too Short": [1, 0, 0],
+    "Mars After Midnight": [1, 0, 0],
+    "Post Hero": [1, 0, 0],
+    "Saturday Edition": [2, 0, 0],
+    "Spellcorked!": [1, 0, 0],
+    "The Keyper": [1, 0, 0],
+    "Time From Earth": [0, 1, 0]
+   }
+  },
+  "102qrcd": {
+   "title": "What are your favorite Games?",
+   "games": {
+    "A Balanced Brew": [3, 0, 0],
+    "Bloom": [1, 0, 0],
+    "Casual Birder": [1, 0, 0],
+    "Crankin's Time Travel Adventure": [2, 0, 0],
+    "Demon Quest '85": [2, 0, 0],
+    "Factory Farming": [1, 0, 0],
+    "Generations": [1, 0, 0],
+    "Loopsy": [1, 0, 0],
+    "Omaze": [1, 0, 0],
+    "Pick Pack Pup": [1, 0, 0],
+    "Rocket Bytes": [1, 0, 0],
+    "Shift": [1, 0, 0],
+    "Sketch, Share, Solve": [2, 0, 0],
+    "Smolitaire": [1, 0, 0],
+    "Skwish": [3, 0, 0],
+    "Tapeworm Disco Puzzle": [2, 0, 0],
+    "Zipper": [2, 0, 0]
+   }
+  },
+  "y6tlbk": {
+   "title": "Recommendations?",
+   "games": {
+    "A Balanced Brew": [4, 0, 0],
+    "A Joke That's Worth $0.99": [2, 0, 0],
+    "Bloom": [3, 0, 0],
+    "Castle Helios": [1, 0, 0],
+    "Down the Oubliette": [1, 0, 0],
+    "Generations": [1, 0, 0],
+    "Legend of Etad": [1, 0, 0],
+    "Life's Too Short": [1, 0, 0],
+    "Loopsy": [1, 0, 0],
+    "Reflector": [1, 0, 0],
+    "Rocket Bytes": [1, 0, 0],
+    "Shadow Gadget": [3, 0, 0],
+    "Shift": [1, 0, 0],
+    "Shining Gadget": [3, 0, 0],
+    "Sketch, Share, Solve": [3, 0, 0],
+    "Skwish": [5, 0, 0],
+    "You Cannot Go Back!": [1, 0, 0]
    }
   }
  }

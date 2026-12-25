@@ -15,12 +15,13 @@ gh workflow run pages.yml
 | Source | File | Updated |
 |---|---|---|
 | itch.io | `data/itch.json` | Every Monday, automatically |
+| Playdate catalog ratings, via PDGames | `data/pdgames.json` | By hand, with the owner's permission |
 | Reviews with a published score | `data/critics.json` | By hand |
 | Reviews without one | `data/reviews.json` | By hand |
 | Reddit | `data/reddit.json` | By hand, with `scripts/add_thread.py` |
 | Genre, season, notes | `data/games.json` | By hand |
 
-Backloggd isn't used, because its robots.txt disallows automated access to its library pages. Reddit is manual because it requires approval for API access and is reported to have closed new requests on 31 October 2026.
+Backloggd isn't used, because its robots.txt disallows automated access to its library pages. Reddit is read through Kagi's extraction API; only counts are stored, never usernames.
 
 Pushing a data change redeploys the site. When you edit a file by hand, change its `updated` date too, because the page shows it.
 
@@ -30,10 +31,10 @@ Pushing a data change redeploys the site. When you edit a file by hand, change i
 
 ### Sources we don't use
 
-- **PDGames** (pdgamez.com) has star ratings for Season games, which would fill the biggest gap, but its robots.txt refuses automated access. Ask the owner before using it.
 - **GameFAQs** blocks Claude and other AI bots by name.
-- **Metacritic and OpenCritic** scores for ports such as Ratcheteer DX. They rate the port, not the Playdate version.
+- **Metacritic and OpenCritic** scores for ports such as Ratcheteer DX. They rate the port, not the Playdate version. The same applies to CritPicks' aggregated scores for PC or Switch releases, such as its seven Blippo+ reviews: they review the port. CritPicks is still useful for finding the outlets that scored the Playdate version.
 - **itch.io comments.** Mostly fans thanking the developer, so they would inflate games sold there.
+- **PDGames' ratings for ports.** PDGames itself is used with permission, but a rating shown on another platform's page rates that version.
 
 ### Add a Reddit thread
 
@@ -46,12 +47,12 @@ python3 scripts/add_thread.py https://www.reddit.com/r/PlaydateConsole/comments/
 
 ### Add a game
 
-itch.io games appear by themselves with the genre "Other". Add an entry to `games` in `data/games.json` to set a genre, season or note. If its itch.io title differs from the name used elsewhere, map the URL in `itch_names`. Use `exclude` for things that aren't games.
+itch.io games appear by themselves with the genre "Other". Add an entry to `games` in `data/games.json` to set a genre, season or note. If its itch.io title differs from the name used elsewhere, map the URL in `itch_names`. Use `exclude` for things that aren't games. Catalog-only games need an entry in `games` before ratings from `data/pdgames.json` can be attached.
 
 ## Scoring
 
 - **Reviews (40%)**: average out of 100, with every game starting from two imaginary average reviews so a lone review can't swing it.
-- **Players (30%)**: itch.io stars. Games with few votes are pulled toward 4.7.
+- **Players (30%)**: itch.io stars pooled with Playdate catalog ratings from PDGames (votes weighted together). Games with few votes are pulled toward 4.7.
 - **Reddit (30%)**: share of positive voices, with mixed counting half. Every game starts from three imaginary voices at 60%, so two fans don't outrank twenty.
 
 Each source is then spread around 75, so an 80 means the same everywhere. A missing source shares its weight among the rest. The main ranking needs two sources, five Reddit voices or three reviews. The constants are at the top of `scripts/build.py`.
