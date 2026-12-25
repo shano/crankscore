@@ -13,7 +13,7 @@ CENTRE, SPREAD, LOW, HIGH = 75, 9, 45, 97  # spreads out bunched star ratings
 REDDIT_PRIOR = (0.6, 3)  # start every game at 60% positive, worth 3 voices
 MIN_VOICES = 2
 REVIEW_PRIOR = 2  # pull games with few reviews toward the average, worth 2 reviews
-SOLO_VOICES = 5  # Reddit voices that qualify a game for the main ranking alone
+SOLO_VOICES = 10 # Reddit voices that qualify a game for the main ranking alone
 
 
 def load(name):

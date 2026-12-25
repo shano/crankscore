@@ -55,7 +55,7 @@ itch.io games appear by themselves with the genre "Other". Add an entry to `game
 - **Players (30%)**: itch.io stars pooled with Playdate catalog ratings from PDGames (votes weighted together). Games with few votes are pulled toward 4.7.
 - **Reddit (30%)**: share of positive voices, with mixed counting half. Every game starts from three imaginary voices at 60%, so two fans don't outrank twenty.
 
-Each source is then spread around 75, so an 80 means the same everywhere. A missing source shares its weight among the rest. The main ranking needs two sources, five Reddit voices or three reviews. The constants are at the top of `scripts/build.py`.
+Each source is then spread around 75, so an 80 means the same everywhere. A missing source shares its weight among the rest. The main ranking needs two sources, ten Reddit voices or three reviews. The constants are at the top of `scripts/build.py`.
 
 ## When the refresh fails
 

@@ -60,6 +60,19 @@ class Scores(unittest.TestCase):
     def test_missing_source_shares_its_weight(self):
         self.assertEqual(build.overall({"C": None, "P": 80, "R": 80}), 80)
 
+    def test_reddit_only_games_need_ten_voices_for_main_ranking(self):
+        meta = {"games": {}, "exclude": [], "itch_names": {}}
+        itch = {"games": {"https://itch.example/x": {"title": "Filler", "stars": 4.0, "votes": 5}}}
+        critics = {"games": {"Filler": [{"outlet": "o", "shown": "8/10", "score": 80, "url": "https://x.example"}]}}
+        reviews = {"games": {}}
+        pdgames = {"games": {}}
+        reddit = {"threads": {"t": {"title": "T", "games": {}}}}
+        for name, n in (("Nine Voices", 9), ("Ten Voices", 10)):
+            reddit["threads"]["t"]["games"][name] = [n, 0, 0]
+        out = {g["n"]: g for g in build.merge(meta, itch, critics, reviews, reddit, pdgames)}
+        self.assertFalse(out["Nine Voices"]["ok"])
+        self.assertTrue(out["Ten Voices"]["ok"])
+
     def test_ratings_pool_itch_and_catalog_votes(self):
         g = {"i": [4.0, 10], "pd": [5.0, 30]}
         stars, votes = build.pooled(g)
