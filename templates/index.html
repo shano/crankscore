@@ -114,4 +114,4 @@ $('pod').onclick=e=>{const b=e.target.closest('button');if(b)jump(b.dataset.n)};
 let saved;try{saved=JSON.parse(localStorage.getItem('crankscore'))}catch{}put({...D,...(saved||{})});draw();
 for(const k in D)$(k).addEventListener(k=='q'||k[0]=='w'?'input':'change',()=>{all=false;draw()});
 $('reset').onclick=()=>{put({...read(),wc:W[0],wp:W[1],wr:W[2]});draw()};$('more').onclick=()=>{all=true;draw()};
-</script></body></html>
+}</script></body></html>
