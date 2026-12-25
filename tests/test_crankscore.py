@@ -1,3 +1,5 @@
+import contextlib
+import io
 import json
 import sys
 import tempfile
@@ -36,7 +38,8 @@ class Itch(unittest.TestCase):
             p.write_text((ROOT / "data/itch.json").read_text())
             before = p.read_text()
             with mock.patch.object(fetch_itch, "DATA", Path(d)), mock.patch.object(fetch_itch, "fetch", return_value=html), mock.patch.object(fetch_itch.time, "sleep"):
-                code = fetch_itch.main()
+                with contextlib.redirect_stdout(io.StringIO()):  # else Actions shows the test's warning
+                    code = fetch_itch.main()
             return code, before, p.read_text()
 
     def test_bad_page_keeps_old_data(self):
