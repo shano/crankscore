@@ -23,6 +23,12 @@ Backloggd isn't used, because its robots.txt disallows automated access to its l
 
 Pushing a data change redeploys the site. When you edit a file by hand, change its `updated` date too, because the page shows it.
 
+### Sources we don't use
+
+- **PDGames** (pdgamez.com) has star ratings for Season games, which would fill the biggest gap, but its robots.txt refuses automated access. Ask the owner before using it.
+- **Metacritic and OpenCritic** scores for ports such as Ratcheteer DX. They rate the port, not the Playdate version.
+- **itch.io comments.** Mostly fans thanking the developer, so they would inflate games sold there.
+
 ### Add a Reddit thread
 
 Read the thread, count each person once per game, and skip developers recommending their own games. Counts are positive/mixed/negative. Only counts are stored, never usernames.
