@@ -55,7 +55,7 @@ button{cursor:pointer;font-weight:600}:focus-visible{outline:3px solid #2b6cff;o
 .g summary::-webkit-details-marker{display:none}.g summary:hover{background:var(--soft)}
 .g .rk{color:var(--mut);font-size:20px}.g .nm b{font-size:18px;line-height:1.2;display:block}.g .nm span{color:var(--mut);font-size:14px}
 .sc{background:var(--p);color:var(--on);font-size:32px;text-align:center;border-radius:8px;padding:8px 0}.sc.t{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--p)}
-.m{font-size:14px}.m i{display:block;height:10px;border:1px solid var(--p);margin-top:3px;position:relative;font-style:normal}
+.m{font-size:14px}.m em{display:block;font-style:normal;color:var(--mut);font-size:12px}.m i{display:block;height:10px;border:1px solid var(--p);margin-top:3px;position:relative;font-style:normal}
 .m i u{position:absolute;inset:0 auto 0 0;background:repeating-conic-gradient(var(--p) 0 25%,transparent 0 50%) 0 0/4px 4px}
 .m.no{color:var(--mut)}.m.no i{border-style:dashed;border-color:var(--mut)}
 .d{padding:2px 0 22px 48px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px}.d p{margin:0;grid-column:1/-1;max-width:68ch}
@@ -70,11 +70,11 @@ button{cursor:pointer;font-weight:600}:focus-visible{outline:3px solid #2b6cff;o
 .how{background:light-dark(#3a1a8a,#150733);color:#f5efff;padding:36px 0 44px}.how h2,.how h3{color:var(--y)}.how h2{font-size:34px;margin-bottom:14px}.how .c{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px 32px}.how h3{margin:0 0 4px;font-size:18px}.how p{margin:0}.how .c+p{margin-top:22px;max-width:70ch}
 </style>
 <footer class="how"><div class="w"><h2>How the number is made</h2><div class="c">
-<div><h3>Reviews</h3><p>__REVIEW_COUNT__ verdicts on __CRITIC_GAMES__ games from outlets and blogs, collected __CRITICS_DATE__. Where a review has no score, Claude judged it as loved (92), liked (78), mixed (55) or disliked (35). Games with few reviews are pulled toward the average.</p></div>
-<div><h3>Player ratings</h3><p>Star ratings from <a href="https://itch.io/games/top-rated/tag-playdate">itch.io</a>, refreshed weekly, pooled with Playdate catalog ratings collected from <a href="https://pdgamez.com">PDGames</a> with its owner's permission. Raw stars bunch together near 4.8, so they are spread around 75. Games with few votes are pulled toward the average.</p></div>
-<div><h3>Reddit</h3><p>__OPINIONS__ opinions from __THREAD_COUNT__ r/PlaydateConsole threads, last updated __REDDIT_DATE__. Each person counts once per game in a thread, marked positive, mixed or negative. Developers plugging their own games are left out. A game needs two voices for a score.</p></div>
+<div><h3>Reviews</h3><p>__REVIEW_COUNT__ review verdicts on __CRITIC_GAMES__ games, collected __CRITICS_DATE__. Unscored reviews were read and judged loved, liked, mixed or disliked.</p></div>
+<div><h3>Player ratings</h3><p>Star ratings from <a href="https://itch.io/games/top-rated/tag-playdate">itch.io</a> and the Playdate catalog, refreshed weekly.</p></div>
+<div><h3>Reddit</h3><p>__OPINIONS__ opinions from __THREAD_COUNT__ r/PlaydateConsole threads, last updated __REDDIT_DATE__. Each person counts once per game per thread.</p></div>
 <div><h3>Read it with care</h3><p>Most threads ask for recommendations, so Reddit leans positive and disappointed players are under-counted. Some blogs mostly write about games they like, so reviews lean positive too. Most Season One reviews are first impressions. A missing rating doesn't mean a bad game.</p></div>
-</div><p>All three sources are spread around 75, so 90 means near the top of this list, not 90% approval. A missing source is skipped and its weight shared among the others. The main ranking needs two sources, ten Reddit voices or three reviews. The first set of Reddit opinions was coded by Claude using keyword matching plus manual corrections, so expect a few errors. Not affiliated with Panic.</p></div></footer>
+</div><p>All three sources are spread around 75, so 90 means near the top of this list, not 90% approval. A missing source is skipped and its weight shared among the others. The main ranking needs two sources, ten Reddit voices or three reviews. Not affiliated with Panic.</p></div></footer>
 <script id="data" type="application/json">__DATA__</script>
 <script>{
 const G=JSON.parse(document.getElementById('data').textContent),T=__THREADS__,W=__WEIGHTS__;
@@ -87,20 +87,20 @@ $('genre').insertAdjacentHTML('beforeend',[...new Set(G.map(g=>g.ge))].sort().ma
 const read=()=>({q:$('q').value,sort:$('sort').value,genre:$('genre').value,season:$('season').value,wc:+$('wc').value,wp:+$('wp').value,wr:+$('wr').value,thin:$('thin').checked});
 const put=s=>{for(const k in D)k=='thin'?$(k).checked=!!s[k]:$(k).value=s[k]??D[k]};
 const S=['Catalog or itch.io','Season One','Season Two','Season Three'];
-const bar=(l,v,x)=>`<div class="m ${v==null?'no':''}">${l} ${v==null?'none':Math.round(v)}<i><u style="width:${v||0}%"></u></i></div>`;
+const bar=(l,v,x)=>`<div class="m ${v==null?'no':''}">${l} ${v==null?'none':Math.round(v)}${x?`<em>${x}</em>`:''}<i><u style="width:${v||0}%"></u></i></div>`;
+const pooled=g=>{let s=0,v=0;[g.i,g.pd].forEach(p=>{if(p){s+=p[0]*p[1];v+=p[1]}});return v?[s/v,v]:null};
+const pcap=g=>{const p=pooled(g);return p?p[0].toFixed(1)+'★ from '+p[1]+' ratings':''};
 function detail(g){const r=g.r,n=voices(g);let h='<div class="d">';if(g.note)h+=`<p>${E(g.note)}</p>`;
- h+='<div><h3>Ratings</h3><ul>'+(g.c||[]).map(c=>`<li><a href="${E(c[3])}">${E(c[0])}</a>: ${E(c[1])}${c[4]?' *':''}</li>`).join('')
- +(g.i?`<li><a href="${E(g.iu)}">itch.io</a>: ${g.i[0].toFixed(1)} / 5 from ${g.i[1]} ratings</li>`:'')
- +(g.pd?`<li><a href="${E(g.pdu)}">Playdate Catalog</a>: ${g.pd[0].toFixed(1)} / 5 from ${g.pd[1]} ratings</li>`:'')
- +(g.c||g.i||g.pd?'':'<li>No reviews or ratings found.</li>')+'</ul>'+((g.c||[]).some(c=>c[4])?'<p style="font-size:14px;color:var(--mut)">* No score published. Claude read the review and judged its verdict.</p>':'')+'</div>';
- h+='<div><h3>Reddit</h3>'+(n?`<div class="sb">${['a','b','c'].map((c,i)=>r[i]?`<span class="${c}" style="width:${r[i]/n*100}%"></span>`:'').join('')}</div>${r[0]} positive, ${r[1]} mixed, ${r[2]} negative<ul>${g.t.map(t=>`<li><a href="https://www.reddit.com/r/PlaydateConsole/comments/${t}/">${E(T[t])}</a></li>`).join('')}</ul>`:'No opinions in the threads read.')+'</div></div>';return h}
+ h+='<div><h3>Reviews</h3>'+(g.c&&g.c.length?`<ul>${g.c.map(c=>`<li><a href="${E(c[3])}">${E(c[0])}</a></li>`).join('')}</ul>`:'<p>None yet.</p>')+'</div>';
+ h+='<div><h3>Ratings</h3>'+((g.i||g.pd)?`<ul>${g.i?`<li><a href="${E(g.iu)}">itch.io</a></li>`:''}${g.pd?`<li><a href="${E(g.pdu)}">Playdate Catalog</a></li>`:''}</ul>`:'<p>None yet.</p>')+'</div>';
+ h+='<div><h3>Reddit</h3>'+(n?`<div class="sb">${['a','b','c'].map((c,i)=>r[i]?`<span class="${c}" style="width:${r[i]/n*100}%"></span>`:'').join('')}</div>${r[0]} positive · ${r[1]} mixed · ${r[2]} negative<ul>${g.t.map(t=>`<li><a href="https://www.reddit.com/r/PlaydateConsole/comments/${t}/">${E(T[t])}</a></li>`).join('')}</ul>`:'<p>None yet.</p>')+'</div></div>';return h}
 function draw(){const s=read(),w=[s.wc,s.wp,s.wr],q=s.q.trim().toLowerCase();
  $('lc').textContent=s.wc;$('lp').textContent=s.wp;$('lr').textContent=s.wr;
  let L=G.map(g=>({g,o:score(g,w)})).filter(x=>x.o!=null&&(s.thin||q||x.g.ok)&&(!q||x.g.n.toLowerCase().includes(q))&&(!s.genre||x.g.ge==s.genre)&&(!s.season||(x.g.s||0)==+s.season));
  const key={o:x=>x.o,P:x=>x.g.P??-1,R:x=>x.g.R??-1,C:x=>x.g.C??-1,v:x=>voices(x.g),d:x=>split(x.g)}[s.sort];
  L.sort((a,b)=>key(b)-key(a)||b.o-a.o);const show=all?L:L.slice(0,25);
  $('count').textContent=L.length?`${L.length} game${L.length==1?'':'s'}${q&&!s.thin?', including those with little evidence':''}`:(w.some(Boolean)?'No games match. Try fewer filters.':'Give at least one source some weight.');
- $('list').innerHTML=show.map(({g,o},i)=>`<details class="g" data-n="${E(g.n)}" ${open.has(g.n)?'open':''}><summary><span class="rk px">${i+1}</span><div class="nm"><b>${E(g.n)}</b><span>${E(g.ge)}, ${S[g.s||0]}</span></div><span class="sc px ${g.ok?'':'t'}">${Math.round(o)}</span>${bar('Reviews',g.C)}${bar('Players',g.P)}${bar('Reddit',g.R)}</summary>${open.has(g.n)?detail(g):''}</details>`).join('');
+ $('list').innerHTML=show.map(({g,o},i)=>`<details class="g" data-n="${E(g.n)}" ${open.has(g.n)?'open':''}><summary><span class="rk px">${i+1}</span><div class="nm"><b>${E(g.n)}</b><span>${E(g.ge)}, ${S[g.s||0]}</span></div><span class="sc px ${g.ok?'':'t'}">${Math.round(o)}</span>${bar('Reviews',g.C,g.c?g.c.length+' review'+(g.c.length==1?'':'s'):'')}${bar('Players',g.P,pcap(g))}${bar('Reddit',g.R,voices(g)?voices(g)+' voices':'')}</summary>${open.has(g.n)?detail(g):''}</details>`).join('');
  $('more').hidden=all||L.length<=25;$('more').textContent=`Show all ${L.length}`;
  const top3=L.filter(x=>x.g.ok).slice(0,3);
  $('pod').innerHTML=top3.map(({g,o})=>`<button data-n="${E(g.n)}"><canvas aria-hidden="true"></canvas><span class="px">${Math.round(o)}</span><b>${E(g.n)}</b></button>`).join('');
