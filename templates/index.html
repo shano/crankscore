@@ -93,7 +93,7 @@ function detail(g){const r=g.r,n=voices(g);let h='<div class="d">';if(g.note)h+=
  +(g.i?`<li><a href="${E(g.iu)}">itch.io</a>: ${g.i[0].toFixed(1)} / 5 from ${g.i[1]} ratings</li>`:'')
  +(g.pd?`<li><a href="${E(g.pdu)}">Playdate Catalog</a>: ${g.pd[0].toFixed(1)} / 5 from ${g.pd[1]} ratings</li>`:'')
  +(g.c||g.i||g.pd?'':'<li>No reviews or ratings found.</li>')+'</ul>'+((g.c||[]).some(c=>c[4])?'<p style="font-size:14px;color:var(--mut)">* No score published. Claude read the review and judged its verdict.</p>':'')+'</div>';
- h+='<div><h3>Reddit</h3>'+(n?`<div class="sb">${['a','b','c'].map((c,i)=>r[i]?`<span class="${c}" style="width:${r[i]/n*100}%"></span>`:'').join('')}</div>${r[0]} positive, ${r[1]} mixed, ${r[2]} negative<ul>${g.t.map(t=>`<li><a href="https://www.reddit.com/r/PlaydateConsole/comments/${t}/">${E(T[t])}</li>`).join('')}</ul>`:'No opinions in the threads read.')+'</div></div>';return h}
+ h+='<div><h3>Reddit</h3>'+(n?`<div class="sb">${['a','b','c'].map((c,i)=>r[i]?`<span class="${c}" style="width:${r[i]/n*100}%"></span>`:'').join('')}</div>${r[0]} positive, ${r[1]} mixed, ${r[2]} negative<ul>${g.t.map(t=>`<li><a href="https://www.reddit.com/r/PlaydateConsole/comments/${t}/">${E(T[t])}</a></li>`).join('')}</ul>`:'No opinions in the threads read.')+'</div></div>';return h}
 function draw(){const s=read(),w=[s.wc,s.wp,s.wr],q=s.q.trim().toLowerCase();
  $('lc').textContent=s.wc;$('lp').textContent=s.wp;$('lr').textContent=s.wr;
  let L=G.map(g=>({g,o:score(g,w)})).filter(x=>x.o!=null&&(s.thin||q||x.g.ok)&&(!q||x.g.n.toLowerCase().includes(q))&&(!s.genre||x.g.ge==s.genre)&&(!s.season||(x.g.s||0)==+s.season));
@@ -102,13 +102,13 @@ function draw(){const s=read(),w=[s.wc,s.wp,s.wr],q=s.q.trim().toLowerCase();
  $('count').textContent=L.length?`${L.length} game${L.length==1?'':'s'}${q&&!s.thin?', including those with little evidence':''}`:(w.some(Boolean)?'No games match. Try fewer filters.':'Give at least one source some weight.');
  $('list').innerHTML=show.map(({g,o},i)=>`<details class="g" data-n="${E(g.n)}" ${open.has(g.n)?'open':''}><summary><span class="rk px">${i+1}</span><div class="nm"><b>${E(g.n)}</b><span>${E(g.ge)}, ${S[g.s||0]}</span></div><span class="sc px ${g.ok?'':'t'}">${Math.round(o)}</span>${bar('Reviews',g.C)}${bar('Players',g.P)}${bar('Reddit',g.R)}</summary>${open.has(g.n)?detail(g):''}</details>`).join('');
  $('more').hidden=all||L.length<=25;$('more').textContent=`Show all ${L.length}`;
+ const top3=L.filter(x=>x.g.ok).slice(0,3);
+ $('pod').innerHTML=top3.map(({g,o})=>`<button data-n="${E(g.n)}"><canvas aria-hidden="true"></canvas><span class="px">${Math.round(o)}</span><b>${E(g.n)}</b></button>`).join('');
+ document.querySelectorAll('#pod canvas').forEach((c,i)=>ball(c,top3[i].o));
  try{localStorage.setItem('crankscore',JSON.stringify(s))}catch{}}
 $('list').addEventListener('toggle',e=>{const d=e.target,n=d.dataset.n;if(!n)return;if(d.open){open.add(n);if(!d.querySelector('.d'))d.insertAdjacentHTML('beforeend',detail(G.find(g=>g.n==n)))}else open.delete(n)},true);
 const B=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
 function ball(c,v){const n=c.width=c.height=72,x=c.getContext('2d'),R=33;x.fillStyle='#4a1fb0';for(let j=0;j<n;j++)for(let i=0;i<n;i++){const a=(i-35.5)/R,b=(j-35.5)/R,d=a*a+b*b;if(d>1)continue;const z=Math.sqrt(1-d),l=(-.5*a-.62*b+.6*z);if(d>.93||l<(B[(j%4)*4+i%4]+.5)/16*.95)x.fillRect(i,j,1,1)}}
-const top3=G.filter(g=>g.ok).map(g=>({g,o:score(g,W)})).sort((a,b)=>b.o-a.o).slice(0,3);
-$('pod').innerHTML=top3.map(({g,o})=>`<button data-n="${E(g.n)}"><canvas aria-hidden="true"></canvas><span class="px">${Math.round(o)}</span><b>${E(g.n)}</b></button>`).join('');
-document.querySelectorAll('#pod canvas').forEach((c,i)=>ball(c,top3[i].o));
 const jump=n=>{put(D);open.add(n);draw();[...document.querySelectorAll('.g')].find(d=>d.dataset.n==n)?.scrollIntoView({block:'center'})};
 $('pod').onclick=e=>{const b=e.target.closest('button');if(b)jump(b.dataset.n)};
 let saved;try{saved=JSON.parse(localStorage.getItem('crankscore'))}catch{}put({...D,...(saved||{})});draw();
