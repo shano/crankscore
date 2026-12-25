@@ -107,17 +107,11 @@ def main():
     src = {k: load(k) for k in ("itch", "critics", "reviews", "reddit", "pdgames")}
     games = merge(load("games"), **src)
     threads = src["reddit"]["threads"]
-    day = lambda s: f"{dt.date.fromisoformat(s):%d %B %Y}".lstrip("0")
     js = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     fill = {
         "__DATA__": js(games),
         "__THREADS__": js({k: t["title"] for k, t in threads.items()}),
-        "__OPINIONS__": str(sum(sum(v) for t in threads.values() for v in t["games"].values())),
-        "__THREAD_COUNT__": str(len(threads)),
-        "__CRITIC_GAMES__": str(sum("c" in g for g in games)),
-        "__REVIEW_COUNT__": str(sum(len(g.get("c", [])) for g in games)),
         "__WEIGHTS__": js(list(WEIGHTS.values())),
-        **{f"__{k.upper()}_DATE__": day(src[k]["updated"]) for k in ("itch", "critics", "reddit")},
     }
     page = (ROOT / "templates" / "index.html").read_text()
     for k, v in fill.items():
