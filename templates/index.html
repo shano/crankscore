@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Crankscore</title>
-<meta name="description" content="An unofficial review aggregator for games on the Playdate handheld, like Metacritic. Ranks games by blending critic reviews, player ratings from itch.io, and sentiment from Reddit threads. Search, filter by genre or season, sort, change source weights, and open a game for its evidence and links. Yellow and black with 1-bit dither patterns.">
+<meta name="description" content="An unofficial review aggregator for games on the Playdate handheld, like Metacritic. Ranks games by blending critic reviews, player ratings from itch.io, and sentiment from Reddit threads. Search, filter by genre or season, sort, change source weights, and open a game for its evidence and links. Yellow and purple with 1-bit dither patterns.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Figtree:wght@400;600;800&display=swap">
 <style>
-:root{color-scheme:light dark;--y:light-dark(#ffc91f,#ffc91f);--k:#191713;--bg:light-dark(#fff,#191713);--ink:light-dark(#191713,#f6f1e4);--mut:light-dark(#5f594c,#b9b19d);--line:light-dark(#d9d4c7,#3d392f);--soft:light-dark(#f5f2ea,#26231c);--bad:light-dark(#c2321b,#ff8a70)}
+:root{color-scheme:light dark;--y:#ffc91f;--k:#2b1166;--p:light-dark(#5b2bcb,#ffc91f);--on:light-dark(#ffd84d,#2b1166);--bg:light-dark(#fbf9ff,#1f0d4a);--ink:light-dark(#2b1166,#f5efff);--mut:light-dark(#65548f,#c3b3ea);--line:light-dark(#ddd0f7,#432a80);--soft:light-dark(#f0e8ff,#2e1766);--bad:light-dark(#c2321b,#ff8f78)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
@@ -34,9 +34,9 @@ button{cursor:pointer;font-weight:600}:focus-visible{outline:3px solid #2b6cff;o
 .ctl label,.wt label{display:block;font-size:14px;font-weight:600}.ctl input,.ctl select{width:100%;margin-top:4px}
 .wt{border-bottom:2px solid var(--ink)}.wt summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .wt div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:16px;align-items:end;padding:4px 0 16px}
-.wt input{width:100%;padding:0;border:0;accent-color:var(--y);background:none}
+.wt input{width:100%;padding:0;border:0;accent-color:var(--p);background:none}
 .st{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;padding:10px 0;color:var(--mut)}
-.st label{display:flex;align-items:center;gap:8px;min-height:44px;color:var(--ink)}.st input{min-height:0;width:22px;height:22px;accent-color:var(--ink)}
+.st label{display:flex;align-items:center;gap:8px;min-height:44px;color:var(--ink)}.st input{min-height:0;width:22px;height:22px;accent-color:var(--p)}
 @media(max-width:700px){.ctl{grid-template-columns:repeat(2,minmax(0,1fr))}.ctl label:nth-child(1){grid-column:1/-1}.wt div{grid-template-columns:1fr}}
 </style>
 <main class="w">
@@ -54,20 +54,20 @@ button{cursor:pointer;font-weight:600}:focus-visible{outline:3px solid #2b6cff;o
 .g summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:34px minmax(0,1fr) 64px 110px 110px 110px;gap:14px;align-items:center;padding:12px 0}
 .g summary::-webkit-details-marker{display:none}.g summary:hover{background:var(--soft)}
 .g .rk{color:var(--mut);font-size:20px}.g .nm b{font-size:18px;line-height:1.2;display:block}.g .nm span{color:var(--mut);font-size:14px}
-.sc{background:var(--y);color:var(--k);font-size:32px;text-align:center;border-radius:8px;padding:8px 0}.sc.t{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
-.m{font-size:14px}.m i{display:block;height:10px;border:1px solid var(--ink);margin-top:3px;position:relative;font-style:normal}
-.m i u{position:absolute;inset:0 auto 0 0;background:repeating-conic-gradient(var(--ink) 0 25%,transparent 0 50%) 0 0/4px 4px}
+.sc{background:var(--p);color:var(--on);font-size:32px;text-align:center;border-radius:8px;padding:8px 0}.sc.t{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--p)}
+.m{font-size:14px}.m i{display:block;height:10px;border:1px solid var(--p);margin-top:3px;position:relative;font-style:normal}
+.m i u{position:absolute;inset:0 auto 0 0;background:repeating-conic-gradient(var(--p) 0 25%,transparent 0 50%) 0 0/4px 4px}
 .m.no{color:var(--mut)}.m.no i{border-style:dashed;border-color:var(--mut)}
 .d{padding:2px 0 22px 48px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px}.d p{margin:0;grid-column:1/-1;max-width:68ch}
 .d h3{font-size:16px;margin:8px 0 4px}.d ul{margin:0;padding:0;list-style:none}.d li{padding:5px 0;overflow-wrap:anywhere}
-.sb{display:flex;height:22px;border:2px solid var(--ink);margin:4px 0}.sb span{height:100%}.sb .a{background:var(--ink)}.sb .b{background:repeating-conic-gradient(var(--ink) 0 25%,transparent 0 50%) 0 0/4px 4px}.sb .c{background:var(--bad)}
+.sb{display:flex;height:22px;border:2px solid var(--p);margin:4px 0}.sb span{height:100%}.sb .a{background:var(--p)}.sb .b{background:repeating-conic-gradient(var(--p) 0 25%,transparent 0 50%) 0 0/4px 4px}.sb .c{background:var(--bad)}
 #more{margin:20px 0 40px}
 @media(max-width:700px){.g summary{grid-template-columns:26px repeat(3,minmax(0,1fr)) 58px;gap:8px 10px}.g .nm{grid-column:2/5}.sc{grid-column:5;font-size:28px}.m{grid-row:2}.m:nth-of-type(2){grid-column:2}.m:nth-of-type(3){grid-column:3}.m:nth-of-type(4){grid-column:4}.d{padding-left:0;grid-template-columns:1fr}}
 </style>
 <section id="list" aria-label="Ranked games"></section><button id="more">Show all</button>
 </main>
 <style>
-.how{background:var(--y);color:var(--k);padding:36px 0 44px}.how h2{font-size:34px;margin-bottom:14px}.how .c{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px 32px}.how h3{margin:0 0 4px;font-size:18px}.how p{margin:0}.how .c+p{margin-top:22px;max-width:70ch}
+.how{background:light-dark(#3a1a8a,#150733);color:#f5efff;padding:36px 0 44px}.how h2,.how h3{color:var(--y)}.how h2{font-size:34px;margin-bottom:14px}.how .c{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px 32px}.how h3{margin:0 0 4px;font-size:18px}.how p{margin:0}.how .c+p{margin-top:22px;max-width:70ch}
 </style>
 <footer class="how"><div class="w"><h2>How the number is made</h2><div class="c">
 <div><h3>Critics</h3><p>The plain average of published review scores, converted to 100. Only __CRITIC_GAMES__ games have a score here, because few outlets put numbers on Playdate games. Updated __CRITICS_DATE__.</p></div>
@@ -103,7 +103,7 @@ function draw(){const s=read(),w=[s.wc,s.wp,s.wr],q=s.q.trim().toLowerCase();
  try{localStorage.setItem('crankscore',JSON.stringify(s))}catch{}}
 $('list').addEventListener('toggle',e=>{const d=e.target,n=d.dataset.n;if(!n)return;if(d.open){open.add(n);if(!d.querySelector('.d'))d.insertAdjacentHTML('beforeend',detail(G.find(g=>g.n==n)))}else open.delete(n)},true);
 const B=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
-function ball(c,v){const n=c.width=c.height=72,x=c.getContext('2d'),R=33;x.fillStyle='#191713';for(let j=0;j<n;j++)for(let i=0;i<n;i++){const a=(i-35.5)/R,b=(j-35.5)/R,d=a*a+b*b;if(d>1)continue;const z=Math.sqrt(1-d),l=(-.5*a-.62*b+.6*z);if(d>.93||l<(B[(j%4)*4+i%4]+.5)/16*.95)x.fillRect(i,j,1,1)}}
+function ball(c,v){const n=c.width=c.height=72,x=c.getContext('2d'),R=33;x.fillStyle='#4a1fb0';for(let j=0;j<n;j++)for(let i=0;i<n;i++){const a=(i-35.5)/R,b=(j-35.5)/R,d=a*a+b*b;if(d>1)continue;const z=Math.sqrt(1-d),l=(-.5*a-.62*b+.6*z);if(d>.93||l<(B[(j%4)*4+i%4]+.5)/16*.95)x.fillRect(i,j,1,1)}}
 const top3=G.filter(g=>g.ok).map(g=>({g,o:score(g,W)})).sort((a,b)=>b.o-a.o).slice(0,3);
 $('pod').innerHTML=top3.map(({g,o})=>`<button data-n="${E(g.n)}"><canvas aria-hidden="true"></canvas><span class="px">${Math.round(o)}</span><b>${E(g.n)}</b></button>`).join('');
 document.querySelectorAll('#pod canvas').forEach((c,i)=>ball(c,top3[i].o));
