@@ -48,7 +48,7 @@ button{cursor:pointer;font-weight:600}:focus-visible{outline:3px solid #2b6cff;o
 <label>Reviews <span id="lc"></span><input id="wc" type="range" min="0" max="100" step="5" value="30"></label>
 <label>Player ratings <span id="lp"></span><input id="wp" type="range" min="0" max="100" step="5" value="40"></label>
 <label>Reddit <span id="lr"></span><input id="wr" type="range" min="0" max="100" step="5" value="30"></label><button id="reset">Reset</button></div></details>
-<div class="st"><span id="count" role="status"></span><label><input type="checkbox" id="thin">Include games with little evidence</label></div>
+<div class="st"><span id="count" role="status"></span><button id="clear" hidden>Clear filters</button><label><input type="checkbox" id="thin">Include games with little evidence</label></div>
 <style>
 .g{border-bottom:1px solid var(--line)}
 .g summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:34px minmax(0,1fr) 64px 110px 110px 110px;gap:14px;align-items:center;padding:12px 0}
@@ -99,7 +99,8 @@ function draw(){const s=read(),w=[s.wc,s.wp,s.wr],q=s.q.trim().toLowerCase();
  let L=G.map(g=>({g,o:score(g,w)})).filter(x=>x.o!=null&&(s.thin||q||x.g.ok)&&(!q||x.g.n.toLowerCase().includes(q))&&(!s.genre||x.g.ge==s.genre)&&(!s.season||(x.g.s||0)==+s.season));
  const key={o:x=>x.o,P:x=>x.g.P??-1,R:x=>x.g.R??-1,C:x=>x.g.C??-1,v:x=>voices(x.g),d:x=>split(x.g)}[s.sort];
  L.sort((a,b)=>key(b)-key(a)||b.o-a.o);const show=all?L:L.slice(0,25);
- $('count').textContent=L.length?`${L.length} game${L.length==1?'':'s'}${q&&!s.thin?', including those with little evidence':''}`:(w.some(Boolean)?'No games match. Try fewer filters.':'Give at least one source some weight.');
+ $('count').textContent=L.length?`${L.length} game${L.length==1?'':'s'}${q&&!s.thin?', including those with little evidence':''}`:(w.some(Boolean)?'No games match your filters.':'Give at least one source some weight.');
+ $('clear').hidden=!(q||s.genre||s.season);
  $('list').innerHTML=show.map(({g,o},i)=>`<details class="g" data-n="${E(g.n)}" ${open.has(g.n)?'open':''}><summary><span class="rk px">${i+1}</span><div class="nm"><b>${E(g.n)}</b><span>${E(g.ge)}, ${S[g.s||0]}</span></div><span class="sc px ${g.ok?'':'t'}">${Math.round(o)}</span>${bar('Reviews',g.C,g.c?g.c.length+' review'+(g.c.length==1?'':'s'):'')}${bar('Players',g.P,pcap(g))}${bar('Reddit',g.R,voices(g)?voices(g)+' voices':'')}</summary>${open.has(g.n)?detail(g):''}</details>`).join('');
  $('more').hidden=all||L.length<=25;$('more').textContent=`Show all ${L.length}`;
  const top3=L.filter(x=>x.g.ok).slice(0,3);
@@ -113,5 +114,5 @@ const jump=n=>{put(D);open.add(n);draw();[...document.querySelectorAll('.g')].fi
 $('pod').onclick=e=>{const b=e.target.closest('button');if(b)jump(b.dataset.n)};
 let saved;try{saved=JSON.parse(localStorage.getItem('crankscore'))}catch{}put({...D,...(saved||{})});draw();
 for(const k in D)$(k).addEventListener(k=='q'||k[0]=='w'?'input':'change',()=>{all=false;draw()});
-$('reset').onclick=()=>{put({...read(),wc:W[0],wp:W[1],wr:W[2]});draw()};$('more').onclick=()=>{all=true;draw()};
+$('reset').onclick=()=>{put({...read(),wc:W[0],wp:W[1],wr:W[2]});draw()};$('clear').onclick=()=>{$('q').value='';$('genre').value='';$('season').value='';$('thin').checked=false;draw()};$('more').onclick=()=>{all=true;draw()};
 }</script></body></html>
